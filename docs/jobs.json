@@ -1,15 +1,63 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-11-29T15:17+01:00",
- "heute": "2026-11-29",
+ "aktualisiert": "2026-11-30T17:57+01:00",
+ "heute": "2026-11-30",
  "quellen": {
   "Arbeitsagentur": "ok",
   "service.bund.de": "ok",
-  "Leibniz-Stellenportal": "ok",
+  "Leibniz-Stellenportal": "fehler",
   "Max-Planck-Gesellschaft": "ok",
   "DeZIM": "ok"
  },
  "jobs": [
+  {
+   "id": "ba:12928-T7UTPCYEBTU03FPU-S",
+   "titel": "Master Data Specialist (gn)",
+   "arbeitgeber": "Experis GmbH",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12928-T7UTPCYEBTU03FPU-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-30",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-30",
+   "zuletzt_gesehen": "2026-11-30",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:13348-1659069-1-S",
+   "titel": "Praktikum im Bereich Engineering & Project Management – Aufbau einer neuen Engine MRO Organisation",
+   "arbeitgeber": "Lufthansa Technik AG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1659069-1-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "praktikum",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-30",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-30",
+   "zuletzt_gesehen": "2026-11-30",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
   {
    "id": "ba:20536-4bymhz34n3-S",
    "titel": "Wissenschaftliche Mitarbeiter*innen/ Doktorand*innen im Instit...",
@@ -29,7 +77,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -54,150 +102,6 @@
    "zuletzt_gesehen": "2026-11-29",
    "arbeitgeber_typ": [
     "forschung"
-   ]
-  },
-  {
-   "id": "ba:18989-986960619-S",
-   "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960619-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-27",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-986960626-S",
-   "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960626-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-27",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:10001-1004081405-S",
-   "titel": "Vibration Analyst Wind Energy (m/w/d) - Hamburg",
-   "arbeitgeber": "8.2  Obst & Hamm GmbH",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004081405-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-27",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-986960714-S",
-   "titel": "Consultant Indirect Tax Technology (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960714-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-27",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-986960749-S",
-   "titel": "Consultant Public Health (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960749-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-27",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-986960768-S",
-   "titel": "Consultant Public Health (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960768-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-27",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "unternehmen"
    ]
   },
   {
@@ -226,6 +130,150 @@
    ]
   },
   {
+   "id": "ba:18989-986960619-S",
+   "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960619-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-27",
+   "zuletzt_gesehen": "2026-11-30",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-986960626-S",
+   "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960626-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-27",
+   "zuletzt_gesehen": "2026-11-30",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:10001-1004081405-S",
+   "titel": "Vibration Analyst Wind Energy (m/w/d) - Hamburg",
+   "arbeitgeber": "8.2  Obst & Hamm GmbH",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004081405-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-27",
+   "zuletzt_gesehen": "2026-11-30",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-986960714-S",
+   "titel": "Consultant Indirect Tax Technology (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960714-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-27",
+   "zuletzt_gesehen": "2026-11-30",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-986960749-S",
+   "titel": "Consultant Public Health (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960749-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-27",
+   "zuletzt_gesehen": "2026-11-30",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-986960768-S",
+   "titel": "Consultant Public Health (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960768-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-27",
+   "zuletzt_gesehen": "2026-11-30",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
    "id": "ba:12513-0007663513-S",
    "titel": "Werkstudent Signalverarbeitung & Datenanalyse (m/w/d)",
    "arbeitgeber": "Korsch AG",
@@ -245,7 +293,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -269,7 +317,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -293,7 +341,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -317,7 +365,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -341,7 +389,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -365,7 +413,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -389,7 +437,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -438,7 +486,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -454,8 +502,7 @@
    "remote": false,
    "land": "Deutschland",
    "regionen": [
-    "Berlin",
-    "Hamburg"
+    "Berlin"
    ],
    "arbeitszeit": [
     "vollzeit"
@@ -463,7 +510,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -487,7 +534,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -511,7 +558,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -533,7 +580,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-11-28",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -605,7 +652,7 @@
    "veroeffentlicht": "2026-11-25",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -629,7 +676,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -653,7 +700,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -678,7 +725,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-24",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -702,7 +749,7 @@
    "veroeffentlicht": "2026-11-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -846,7 +893,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -870,7 +917,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -916,31 +963,7 @@
    "veroeffentlicht": "2026-10-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "seite:DeZIM:aHR0cHM6Ly93d3cuZGV6aW0taW5zdGl0dXQuZGUvam9icy9z",
-   "titel": "Studentische Mitarbeiter*innen (m/w/d/k.A.)",
-   "arbeitgeber": "Deutsches Zentrum für Integrations- und Migrationsforschung (DeZIM)",
-   "ort": "Berlin",
-   "url": "https://www.dezim-institut.de/jobs/studentische-mitarbeiterinnen-m-w-d-ka/",
-   "quelle": "DeZIM",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-11-28",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1132,26 +1155,25 @@
    ]
   },
   {
-   "id": "ba:19315-1655895-1-S",
-   "titel": "Wissenschaftliche*r Mitarbeiter*in im Bereich Bodenkunde (w/m/d)",
-   "arbeitgeber": "Johann Heinrich von Thünen-Institut",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19315-1655895-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
+   "id": "seite:DeZIM:aHR0cHM6Ly93d3cuZGV6aW0taW5zdGl0dXQuZGUvam9icy9z",
+   "titel": "Studentische Mitarbeiter*innen (m/w/d/k.A.)",
+   "arbeitgeber": "Deutsches Zentrum für Integrations- und Migrationsforschung (DeZIM)",
+   "ort": "Berlin",
+   "url": "https://www.dezim-institut.de/jobs/studentische-mitarbeiterinnen-m-w-d-ka/",
+   "quelle": "DeZIM",
+   "typ": "werkstudent",
    "remote": false,
    "land": "Deutschland",
    "regionen": [
-    "Hamburg"
+    "Berlin"
    ],
    "arbeitszeit": [
-    "teilzeit",
-    "vollzeit"
+    "teilzeit"
    ],
-   "veroeffentlicht": "2026-11-20",
+   "veroeffentlicht": null,
    "frist": null,
-   "zuerst_gesehen": "2026-11-20",
-   "zuletzt_gesehen": "2026-11-26",
+   "zuerst_gesehen": "2026-11-21",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1175,7 +1197,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-20",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1199,7 +1221,7 @@
    "veroeffentlicht": "2026-11-19",
    "frist": null,
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1224,7 +1246,7 @@
    "veroeffentlicht": "2026-11-19",
    "frist": null,
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1246,7 +1268,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": "2026-12-16",
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "oeffentlich"
    ]
@@ -1270,7 +1292,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1295,7 +1317,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -1320,7 +1342,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1345,7 +1367,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1369,7 +1391,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1393,7 +1415,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1417,7 +1439,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1441,7 +1463,7 @@
    "veroeffentlicht": "2026-11-16",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1465,7 +1487,7 @@
    "veroeffentlicht": "2026-11-16",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1489,7 +1511,7 @@
    "veroeffentlicht": "2026-11-12",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1513,7 +1535,7 @@
    "veroeffentlicht": "2026-11-12",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1537,7 +1559,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1561,7 +1583,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1586,7 +1608,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1610,7 +1632,7 @@
    "veroeffentlicht": "2026-11-10",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1634,7 +1656,7 @@
    "veroeffentlicht": "2026-11-10",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1658,7 +1680,7 @@
    "veroeffentlicht": "2026-11-10",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1682,7 +1704,7 @@
    "veroeffentlicht": "2026-11-09",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1706,7 +1728,7 @@
    "veroeffentlicht": "2026-11-09",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1730,7 +1752,7 @@
    "veroeffentlicht": "2026-11-09",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1755,7 +1777,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1779,7 +1801,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1803,7 +1825,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1827,7 +1849,7 @@
    "veroeffentlicht": "2026-11-05",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1851,7 +1873,7 @@
    "veroeffentlicht": "2026-11-05",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1876,7 +1898,7 @@
    "veroeffentlicht": "2026-11-05",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1900,32 +1922,7 @@
    "veroeffentlicht": "2026-11-02",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:12513-0007660724-S",
-   "titel": "Werkstudent Signalverarbeitung & Datenanalyse (m/w/d)",
-   "arbeitgeber": "Korsch AG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007660724-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit",
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-10-30",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-26",
+   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1952,30 +1949,6 @@
    "zuletzt_gesehen": "2026-11-27",
    "arbeitgeber_typ": [
     "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:10001-1003932851-S",
-   "titel": "Wiss. Mitarbeiter:in zur Promotion „Stadt- und Regionalökonomie“",
-   "arbeitgeber": "HafenCity Universität Hamburg",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003932851-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-10-29",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-26",
-   "arbeitgeber_typ": [
-    "forschung"
    ]
   }
  ]
