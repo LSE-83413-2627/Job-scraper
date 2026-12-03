@@ -1,7 +1,7 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-02T00:55+01:00",
- "heute": "2026-12-02",
+ "aktualisiert": "2026-12-03T06:05+01:00",
+ "heute": "2026-12-03",
  "quellen": {
   "Arbeitsagentur": "ok",
   "service.bund.de": "ok",
@@ -10,6 +10,124 @@
   "DeZIM": "ok"
  },
  "jobs": [
+  {
+   "id": "ba:12465-1659920-1-S",
+   "titel": "Research Scientist – Large Language Models & Reasoning (f/m/d)",
+   "arbeitgeber": "Siemens AG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659920-1-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-02",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:20536-5n448wdzx2-S",
+   "titel": "Research Associate (m/f/d) at the Institute of Applied Polymer...",
+   "arbeitgeber": "Technische Universität Hamburg",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-5n448wdzx2-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "teilzeit"
+   ],
+   "veroeffentlicht": "2026-12-02",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "ba:20536-853e2pbb63-S",
+   "titel": "Wissenschaftliche*r Mitarbeiter*in am Institut für Thermische ...",
+   "arbeitgeber": "Technische Universität Hamburg",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-853e2pbb63-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-02",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "bund:6739485",
+   "titel": "Referent*in als Data Scientist",
+   "arbeitgeber": "Bundesministerium für Arbeit und Soziales",
+   "ort": "Berlin",
+   "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Bundesministerium-fuer-Arbeit-und-Soziales/2026/12/6739485.html",
+   "quelle": "service.bund.de",
+   "typ": "weitere",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [],
+   "veroeffentlicht": "2026-12-02",
+   "frist": "2026-12-16",
+   "zuerst_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "oeffentlich"
+   ]
+  },
+  {
+   "id": "leibniz:studentische-hilfskraft-mwdx-fuer-die-abteilung-praevention-und-evaluation",
+   "titel": "Studentische Hilfskraft (m/w/d/x) für die Abteilung „Prävention und Evaluation\"",
+   "arbeitgeber": "Leibniz-Institut für Präventionsforschung und Epidemiologie (BIPS), Bremen <!--",
+   "ort": "Bremen <!--",
+   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-mwdx-fuer-die-abteilung-praevention-und-evaluation",
+   "quelle": "Leibniz-Stellenportal",
+   "typ": "werkstudent",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Weitere Orte"
+   ],
+   "arbeitszeit": [
+    "teilzeit"
+   ],
+   "veroeffentlicht": null,
+   "frist": null,
+   "zuerst_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
   {
    "id": "ba:20634-01517581-S",
    "titel": "Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)",
@@ -30,7 +148,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -54,7 +172,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -78,7 +196,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -100,7 +218,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": "2026-12-27",
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "oeffentlich"
    ]
@@ -122,7 +240,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -144,7 +262,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -192,7 +310,7 @@
    "veroeffentlicht": "2026-11-30",
    "frist": null,
    "zuerst_gesehen": "2026-11-30",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -216,7 +334,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -238,19 +356,19 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
   },
   {
-   "id": "ba:20354-1658097-1-S",
-   "titel": "PhD student (m/f/d) in the field of Physical Chemistry or a related discipline",
-   "arbeitgeber": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
+   "id": "ba:12465-1656071-1-S",
+   "titel": "Working Student (f/m/d) R&D Digitalization & AI Infrastructure",
+   "arbeitgeber": "Siemens AG",
    "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20354-1658097-1-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1656071-1-S",
    "quelle": "Arbeitsagentur",
-   "typ": "phd",
+   "typ": "werkstudent",
    "remote": false,
    "land": "Deutschland",
    "regionen": [
@@ -259,59 +377,10 @@
    "arbeitszeit": [
     "teilzeit"
    ],
-   "veroeffentlicht": "2026-11-27",
+   "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "forschung",
-    "oeffentlich"
-   ]
-  },
-  {
-   "id": "ba:18989-986960619-S",
-   "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960619-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-27",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-986960626-S",
-   "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960626-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-27",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -341,6 +410,54 @@
    ]
   },
   {
+   "id": "ba:18989-986960619-S",
+   "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960619-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-27",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-986960626-S",
+   "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960626-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-27",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
    "id": "ba:18989-986960714-S",
    "titel": "Consultant Indirect Tax Technology (w/m/d)",
    "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
@@ -359,7 +476,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -383,7 +500,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -407,7 +524,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -432,7 +549,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -456,7 +573,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -480,7 +597,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -504,7 +621,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -528,7 +645,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -552,7 +669,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -576,31 +693,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:12465-1656071-1-S",
-   "titel": "Working Student (f/m/d) R&D Digitalization & AI Infrastructure",
-   "arbeitgeber": "Siemens AG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1656071-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-11-26",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -624,7 +717,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -648,7 +741,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -672,7 +765,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -694,7 +787,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -718,7 +811,7 @@
    "veroeffentlicht": "2026-11-25",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -766,7 +859,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -791,7 +884,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-24",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -815,7 +908,7 @@
    "veroeffentlicht": "2026-11-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -839,7 +932,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -863,7 +956,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -891,122 +984,6 @@
    ]
   },
   {
-   "id": "leibniz:wissenschaftlicher-mitarbeiterin-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomische-panel-soep",
-   "titel": "Wissenschaftliche*r Mitarbeiter*in (w/m/div) für die forschungsbasierte Infrastruktureinrichtung Sozio-oekonomische Panel (SOEP)",
-   "arbeitgeber": "DIW Berlin - Deutsches Institut für Wirtschaftsforschung (DIW) <!--",
-   "ort": "",
-   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/wissenschaftlicher-mitarbeiterin-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomische-panel-soep",
-   "quelle": "Leibniz-Stellenportal",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "leibniz:studentischer-mitarbeiterin-digitalisierung-mwd",
-   "titel": "Studentische*r Mitarbeiter*in Digitalisierung (m/w/d)",
-   "arbeitgeber": "Wissenschaftszentrum Berlin für Sozialforschung (WZB) <!--",
-   "ort": "",
-   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentischer-mitarbeiterin-digitalisierung-mwd",
-   "quelle": "Leibniz-Stellenportal",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "leibniz:fachreferentindatenanalystin-wmd-fuer-konjunktur-und-befragungen-fuer-den-bereich-ifo-zentrum-fuer-makrooekonomik-und-befragungen",
-   "titel": "Fachreferent*in/Datenanalyst*in (w/m/d) für Konjunktur und Befragungen für den Bereich ifo Zentrum für Makroökonomik und Befragungen",
-   "arbeitgeber": "ifo Institut Leibniz-Institut für Wirtschaftsforschung an der Universität München e. V. (ifo) <!--",
-   "ort": "",
-   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/fachreferentindatenanalystin-wmd-fuer-konjunktur-und-befragungen-fuer-den-bereich-ifo-zentrum-fuer-makrooekonomik-und-befragungen",
-   "quelle": "Leibniz-Stellenportal",
-   "typ": "weitere",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Weitere Orte"
-   ],
-   "arbeitszeit": [],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "leibniz:studentische-hilfskraft-wmd-fuer-den-service-und-forschungsbereich-forschungsdatenmanagement-fdm-der-abteilung-forschungsinfrastruktur-fi",
-   "titel": "Studentische Hilfskraft (w/m/d) für den Service- und Forschungsbereich Forschungsdatenmanagement (FDM) der Abteilung Forschungsinfrastruktur (FI)",
-   "arbeitgeber": "DIW Berlin - Deutsches Institut für Wirtschaftsforschung (DIW) <!--",
-   "ort": "",
-   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-wmd-fuer-den-service-und-forschungsbereich-forschungsdatenmanagement-fdm-der-abteilung-forschungsinfrastruktur-fi",
-   "quelle": "Leibniz-Stellenportal",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "leibniz:wissenschaftliche-studentische-hilfskraft-mwdiv-emmy-noether-nachwuchsforschungsgruppe-grenzen-und-gedaechtnis",
-   "titel": "Wissenschaftliche / studentische Hilfskraft (m/w/div) Emmy Noether Nachwuchsforschungsgruppe „Grenzen und Gedächtnis“",
-   "arbeitgeber": "Leibniz-Institut für Raumbezogene Sozialforschung (IRS), Erkner <!--",
-   "ort": "Erkner <!--",
-   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/wissenschaftliche-studentische-hilfskraft-mwdiv-emmy-noether-nachwuchsforschungsgruppe-grenzen-und-gedaechtnis",
-   "quelle": "Leibniz-Stellenportal",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Weitere Orte"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-11-29",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
    "id": "leibniz:studentische-hilfskraft-mwd-als-unterstuetzung-von-forschungsprojekten-zur-geschichte-von-wirtschaftspolitik-unternehmen-und-moralischer-oekonomie",
    "titel": "Studentische Hilfskraft (m/w/d) als Unterstützung von Forschungsprojekten zur Geschichte von Wirtschaftspolitik, Unternehmen und moralischer Ökonomie",
    "arbeitgeber": "Leibniz-Zentrum für Zeithistorische Forschung Potsdam (ZZF) <!--",
@@ -1025,7 +1002,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1049,7 +1026,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1071,7 +1048,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1095,7 +1072,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1119,7 +1096,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-20",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1143,7 +1120,7 @@
    "veroeffentlicht": "2026-11-19",
    "frist": null,
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1168,7 +1145,7 @@
    "veroeffentlicht": "2026-11-19",
    "frist": null,
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1190,7 +1167,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": "2026-12-16",
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "oeffentlich"
    ]
@@ -1239,7 +1216,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -1264,7 +1241,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1289,7 +1266,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1313,7 +1290,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1337,7 +1314,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1361,7 +1338,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1409,7 +1386,7 @@
    "veroeffentlicht": "2026-11-16",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1433,7 +1410,7 @@
    "veroeffentlicht": "2026-11-12",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1457,7 +1434,7 @@
    "veroeffentlicht": "2026-11-12",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1505,7 +1482,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1530,7 +1507,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1608,54 +1585,6 @@
    ]
   },
   {
-   "id": "ba:13348-1651695-1-S",
-   "titel": "Internship Operational Excellence & Business Intelligence (BI & AI)",
-   "arbeitgeber": "Lufthansa Technik AG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651695-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "praktikum",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-09",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:13348-1651694-1-S",
-   "titel": "Praktikum im Bereich Operational Excellence & Business Intelligence (BI & AI)",
-   "arbeitgeber": "Lufthansa Technik AG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651694-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "praktikum",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-09",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
    "id": "ba:20279-k62365.1111-S",
    "titel": "Werkstudent*in mobiles Sensorsystem (m/w/d)",
    "arbeitgeber": "ENQT GmbH",
@@ -1680,6 +1609,54 @@
    ]
   },
   {
+   "id": "ba:13348-1651695-1-S",
+   "titel": "Internship Operational Excellence & Business Intelligence (BI & AI)",
+   "arbeitgeber": "Lufthansa Technik AG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651695-1-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "praktikum",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-09",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-18",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:13348-1651694-1-S",
+   "titel": "Praktikum im Bereich Operational Excellence & Business Intelligence (BI & AI)",
+   "arbeitgeber": "Lufthansa Technik AG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651694-1-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "praktikum",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-09",
+   "frist": null,
+   "zuerst_gesehen": "2026-11-18",
+   "zuletzt_gesehen": "2026-12-03",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
    "id": "ba:10001-1003976655-S",
    "titel": "Werkstudent:in / Praktikant:in (d/w/m) Digitalisierung - Arbeitsicherheit",
    "arbeitgeber": "Unilever D Holding GmbH",
@@ -1699,7 +1676,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1723,7 +1700,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1747,7 +1724,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1820,7 +1797,7 @@
    "veroeffentlicht": "2026-11-05",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]

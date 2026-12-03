@@ -1,146 +1,5 @@
 [
  {
-  "id": "ba:20354-1658097-1-S",
-  "titel": "PhD student (m/f/d) in the field of Physical Chemistry or a related discipline",
-  "arbeitgeber": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20354-1658097-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-11-29",
-  "arbeitgeber_typ": [
-   "forschung",
-   "oeffentlich"
-  ]
- },
- {
-  "id": "leibniz:wissenschaftlicher-mitarbeiterin-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomische-panel-soep",
-  "titel": "Wissenschaftliche*r Mitarbeiter*in (w/m/div) für die forschungsbasierte Infrastruktureinrichtung Sozio-oekonomische Panel (SOEP)",
-  "arbeitgeber": "DIW Berlin - Deutsches Institut für Wirtschaftsforschung (DIW) <!--",
-  "ort": "",
-  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/wissenschaftlicher-mitarbeiterin-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomische-panel-soep",
-  "quelle": "Leibniz-Stellenportal",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [],
-  "veroeffentlicht": null,
-  "frist": null,
-  "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-11-29",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "leibniz:studentischer-mitarbeiterin-digitalisierung-mwd",
-  "titel": "Studentische*r Mitarbeiter*in Digitalisierung (m/w/d)",
-  "arbeitgeber": "Wissenschaftszentrum Berlin für Sozialforschung (WZB) <!--",
-  "ort": "",
-  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentischer-mitarbeiterin-digitalisierung-mwd",
-  "quelle": "Leibniz-Stellenportal",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": null,
-  "frist": null,
-  "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-11-29",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "leibniz:fachreferentindatenanalystin-wmd-fuer-konjunktur-und-befragungen-fuer-den-bereich-ifo-zentrum-fuer-makrooekonomik-und-befragungen",
-  "titel": "Fachreferent*in/Datenanalyst*in (w/m/d) für Konjunktur und Befragungen für den Bereich ifo Zentrum für Makroökonomik und Befragungen",
-  "arbeitgeber": "ifo Institut Leibniz-Institut für Wirtschaftsforschung an der Universität München e. V. (ifo) <!--",
-  "ort": "",
-  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/fachreferentindatenanalystin-wmd-fuer-konjunktur-und-befragungen-fuer-den-bereich-ifo-zentrum-fuer-makrooekonomik-und-befragungen",
-  "quelle": "Leibniz-Stellenportal",
-  "typ": "weitere",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Weitere Orte"
-  ],
-  "arbeitszeit": [],
-  "veroeffentlicht": null,
-  "frist": null,
-  "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-11-29",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "leibniz:studentische-hilfskraft-wmd-fuer-den-service-und-forschungsbereich-forschungsdatenmanagement-fdm-der-abteilung-forschungsinfrastruktur-fi",
-  "titel": "Studentische Hilfskraft (w/m/d) für den Service- und Forschungsbereich Forschungsdatenmanagement (FDM) der Abteilung Forschungsinfrastruktur (FI)",
-  "arbeitgeber": "DIW Berlin - Deutsches Institut für Wirtschaftsforschung (DIW) <!--",
-  "ort": "",
-  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-wmd-fuer-den-service-und-forschungsbereich-forschungsdatenmanagement-fdm-der-abteilung-forschungsinfrastruktur-fi",
-  "quelle": "Leibniz-Stellenportal",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": null,
-  "frist": null,
-  "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-11-29",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "leibniz:wissenschaftliche-studentische-hilfskraft-mwdiv-emmy-noether-nachwuchsforschungsgruppe-grenzen-und-gedaechtnis",
-  "titel": "Wissenschaftliche / studentische Hilfskraft (m/w/div) Emmy Noether Nachwuchsforschungsgruppe „Grenzen und Gedächtnis“",
-  "arbeitgeber": "Leibniz-Institut für Raumbezogene Sozialforschung (IRS), Erkner <!--",
-  "ort": "Erkner <!--",
-  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/wissenschaftliche-studentische-hilfskraft-mwdiv-emmy-noether-nachwuchsforschungsgruppe-grenzen-und-gedaechtnis",
-  "quelle": "Leibniz-Stellenportal",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Weitere Orte"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": null,
-  "frist": null,
-  "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-11-29",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
   "id": "ba:10001-1004031064-S",
   "titel": "Wissenschaftliche*r Mitarbeiter*in (w/m/div)",
   "arbeitgeber": "Deutsches Institut für Wirtschaftsforschung e.V.",
@@ -331,198 +190,6 @@
   ]
  },
  {
-  "id": "ba:13334-00005f6724e001-S",
-  "titel": "Werkstudent:in Data & Analytics (m/w/d)",
-  "arbeitgeber": "EDEKA IT Stiftung & Co. OHG",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13334-00005f6724e001-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-11-16",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:18989-986960619-S",
-  "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
-  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960619-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:12288-4996082313-S",
-  "titel": "Doktorand Predictive Analytics als Analyst / Consultant (w|m|d) | findic",
-  "arbeitgeber": "findic",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996082313-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-12",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "ba:12122-984823891-S",
-  "titel": "Datenassistent (m/w/d)",
-  "arbeitgeber": "persona service AG & Co.KG Niederlassung Chemnitz-Nord",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-984823891-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-19",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-19",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:12288-4996073275-S",
-  "titel": "Doktorand Graph Intelligence & Agentic Graph RAG als Analyst / Consultant (w|m|d) | findic",
-  "arbeitgeber": "findic",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073275-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-12",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "ba:20478-2381830-S",
-  "titel": "Consultant Digital Analytics & Optimization (m/w/d)",
-  "arbeitgeber": "Deutsche Telekom MMS GmbH",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20478-2381830-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-20",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:18989-986960626-S",
-  "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
-  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960626-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:12928-T7UTPCYEBTU03FPU-S",
-  "titel": "Master Data Specialist (gn)",
-  "arbeitgeber": "Experis GmbH",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12928-T7UTPCYEBTU03FPU-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-30",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-30",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
   "id": "ba:10001-1004081405-S",
   "titel": "Vibration Analyst Wind Energy (m/w/d) - Hamburg",
   "arbeitgeber": "8.2  Obst & Hamm GmbH",
@@ -534,271 +201,6 @@
   "land": "Deutschland",
   "regionen": [
    "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:20634-01517581-S",
-  "titel": "Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)",
-  "arbeitgeber": "Robert Koch-Institut",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20634-01517581-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": true,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit",
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-12-01",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "ba:20536-4bymhz34n3-S",
-  "titel": "Wissenschaftliche Mitarbeiter*innen/ Doktorand*innen im Instit...",
-  "arbeitgeber": "Technische Universität Hamburg",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-4bymhz34n3-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-28",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "ba:10001-1004076323-S",
-  "titel": "Werkstudent:in Netzpläne (m/w/d)",
-  "arbeitgeber": "aconium GmbH Hauptsitz Berlin",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076323-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-11-26",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:12465-1656071-1-S",
-  "titel": "Working Student (f/m/d) R&D Digitalization & AI Infrastructure",
-  "arbeitgeber": "Siemens AG",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1656071-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-11-26",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:13348-1656246-1-S",
-  "titel": "Internship Digitization & Process Optimization",
-  "arbeitgeber": "Lufthansa Technik AG",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1656246-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "praktikum",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-20",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-20",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:13348-1651695-1-S",
-  "titel": "Internship Operational Excellence & Business Intelligence (BI & AI)",
-  "arbeitgeber": "Lufthansa Technik AG",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651695-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "praktikum",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-09",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:13348-1651694-1-S",
-  "titel": "Praktikum im Bereich Operational Excellence & Business Intelligence (BI & AI)",
-  "arbeitgeber": "Lufthansa Technik AG",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651694-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "praktikum",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-09",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:15794-471863_50541-1-S",
-  "titel": "Trainee Cloud & Data - Dein Einstieg in Artificial Intelligence & Data (m/w/d)",
-  "arbeitgeber": "Deloitte GmbH",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471863_50541-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "trainee",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-11",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:15794-471862_50565-1-S",
-  "titel": "Trainee Cloud & Data - Dein Einstieg in AI Insights & Intelligent Automation (m/w/d)",
-  "arbeitgeber": "Deloitte GmbH",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471862_50565-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "trainee",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-17",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:18989-986960714-S",
-  "titel": "Consultant Indirect Tax Technology (w/m/d)",
-  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960714-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:18989-986960749-S",
-  "titel": "Consultant Public Health (w/m/d)",
-  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960749-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
   ],
   "arbeitszeit": [
    "vollzeit"
@@ -833,30 +235,6 @@
   "zuletzt_gesehen": "2026-12-02",
   "arbeitgeber_typ": [
    "forschung"
-  ]
- },
- {
-  "id": "ba:18989-986960768-S",
-  "titel": "Consultant Public Health (w/m/d)",
-  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960768-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
   ]
  },
  {
@@ -908,106 +286,6 @@
   ]
  },
  {
-  "id": "ba:16729-2026-725-S",
-  "titel": "Wissenschaftliche/r Mitarbeitende/r (m/w/d)",
-  "arbeitgeber": "Bundespolizeipräsidium",
-  "ort": "Potsdam (Brandenburg)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16729-2026-725-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit",
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-18",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "forschung",
-   "oeffentlich"
-  ]
- },
- {
-  "id": "ba:10001-1004095567-S",
-  "titel": "wissenschaftliche/r Mitarbeiter/in (m/w/d) “ im Themenbereich „Nachhaltiges Lieferkettenmanagement“",
-  "arbeitgeber": "Hochschule für Wirtschaft und Recht Personalbüro",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004095567-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": true,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-12-01",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "ba:12456-1598208-3-S",
-  "titel": "Referent:in strategische Beschaffung",
-  "arbeitgeber": "Deutsche Bahn AG",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1598208-3-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit",
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-19",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-19",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:12513-0007663513-S",
-  "titel": "Werkstudent Signalverarbeitung & Datenanalyse (m/w/d)",
-  "arbeitgeber": "Korsch AG",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007663513-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit",
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
   "id": "ba:20279-k62365.1111-S",
   "titel": "Werkstudent*in mobiles Sensorsystem (m/w/d)",
   "arbeitgeber": "ENQT GmbH",
@@ -1024,31 +302,6 @@
    "teilzeit"
   ],
   "veroeffentlicht": "2026-11-09",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:10001-1003976655-S",
-  "titel": "Werkstudent:in / Praktikant:in (d/w/m) Digitalisierung - Arbeitsicherheit",
-  "arbeitgeber": "Unilever D Holding GmbH",
-  "ort": "Buxtehude (Niedersachsen)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003976655-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "teilzeit",
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-06",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
   "zuletzt_gesehen": "2026-12-02",
@@ -1081,6 +334,660 @@
   ]
  },
  {
+  "id": "ba:13334-00005f6724e001-S",
+  "titel": "Werkstudent:in Data & Analytics (m/w/d)",
+  "arbeitgeber": "EDEKA IT Stiftung & Co. OHG",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13334-00005f6724e001-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-11-16",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:18989-986960619-S",
+  "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
+  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960619-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-27",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-27",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:12288-4996082313-S",
+  "titel": "Doktorand Predictive Analytics als Analyst / Consultant (w|m|d) | findic",
+  "arbeitgeber": "findic",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996082313-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-12",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:12122-984823891-S",
+  "titel": "Datenassistent (m/w/d)",
+  "arbeitgeber": "persona service AG & Co.KG Niederlassung Chemnitz-Nord",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-984823891-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-19",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-19",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:12288-4996073275-S",
+  "titel": "Doktorand Graph Intelligence & Agentic Graph RAG als Analyst / Consultant (w|m|d) | findic",
+  "arbeitgeber": "findic",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073275-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-12",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:20478-2381830-S",
+  "titel": "Consultant Digital Analytics & Optimization (m/w/d)",
+  "arbeitgeber": "Deutsche Telekom MMS GmbH",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20478-2381830-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-20",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-27",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:18989-986960626-S",
+  "titel": "Consultant Data Analytics Global Transformation Tax (w/m/d)",
+  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960626-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-27",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-27",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:12928-T7UTPCYEBTU03FPU-S",
+  "titel": "Master Data Specialist (gn)",
+  "arbeitgeber": "Experis GmbH",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12928-T7UTPCYEBTU03FPU-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-30",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-30",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:20634-01517581-S",
+  "titel": "Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)",
+  "arbeitgeber": "Robert Koch-Institut",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20634-01517581-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": true,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit",
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-01",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:12465-1659920-1-S",
+  "titel": "Research Scientist – Large Language Models & Reasoning (f/m/d)",
+  "arbeitgeber": "Siemens AG",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659920-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-02",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-03",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:20536-4bymhz34n3-S",
+  "titel": "Wissenschaftliche Mitarbeiter*innen/ Doktorand*innen im Instit...",
+  "arbeitgeber": "Technische Universität Hamburg",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-4bymhz34n3-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-27",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-28",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:20536-5n448wdzx2-S",
+  "titel": "Research Associate (m/f/d) at the Institute of Applied Polymer...",
+  "arbeitgeber": "Technische Universität Hamburg",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-5n448wdzx2-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-02",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-03",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:10001-1004076323-S",
+  "titel": "Werkstudent:in Netzpläne (m/w/d)",
+  "arbeitgeber": "aconium GmbH Hauptsitz Berlin",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076323-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-11-26",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-26",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:12465-1656071-1-S",
+  "titel": "Working Student (f/m/d) R&D Digitalization & AI Infrastructure",
+  "arbeitgeber": "Siemens AG",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1656071-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-02",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-27",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:13348-1656246-1-S",
+  "titel": "Internship Digitization & Process Optimization",
+  "arbeitgeber": "Lufthansa Technik AG",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1656246-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "praktikum",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-20",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-20",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:13348-1651695-1-S",
+  "titel": "Internship Operational Excellence & Business Intelligence (BI & AI)",
+  "arbeitgeber": "Lufthansa Technik AG",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651695-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "praktikum",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-09",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:13348-1651694-1-S",
+  "titel": "Praktikum im Bereich Operational Excellence & Business Intelligence (BI & AI)",
+  "arbeitgeber": "Lufthansa Technik AG",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651694-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "praktikum",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-09",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:15794-471863_50541-1-S",
+  "titel": "Trainee Cloud & Data - Dein Einstieg in Artificial Intelligence & Data (m/w/d)",
+  "arbeitgeber": "Deloitte GmbH",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471863_50541-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "trainee",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-11",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:15794-471862_50565-1-S",
+  "titel": "Trainee Cloud & Data - Dein Einstieg in AI Insights & Intelligent Automation (m/w/d)",
+  "arbeitgeber": "Deloitte GmbH",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471862_50565-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "trainee",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-17",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:18989-986960714-S",
+  "titel": "Consultant Indirect Tax Technology (w/m/d)",
+  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960714-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-27",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-27",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:18989-986960749-S",
+  "titel": "Consultant Public Health (w/m/d)",
+  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960749-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-27",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-27",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:18989-986960768-S",
+  "titel": "Consultant Public Health (w/m/d)",
+  "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960768-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-27",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-27",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:16729-2026-725-S",
+  "titel": "Wissenschaftliche/r Mitarbeitende/r (m/w/d)",
+  "arbeitgeber": "Bundespolizeipräsidium",
+  "ort": "Potsdam (Brandenburg)",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16729-2026-725-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit",
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-18",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung",
+   "oeffentlich"
+  ]
+ },
+ {
+  "id": "ba:10001-1004095567-S",
+  "titel": "wissenschaftliche/r Mitarbeiter/in (m/w/d) “ im Themenbereich „Nachhaltiges Lieferkettenmanagement“",
+  "arbeitgeber": "Hochschule für Wirtschaft und Recht Personalbüro",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004095567-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": true,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-01",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:12456-1598208-3-S",
+  "titel": "Referent:in strategische Beschaffung",
+  "arbeitgeber": "Deutsche Bahn AG",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1598208-3-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit",
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-19",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-19",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:12513-0007663513-S",
+  "titel": "Werkstudent Signalverarbeitung & Datenanalyse (m/w/d)",
+  "arbeitgeber": "Korsch AG",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12513-0007663513-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit",
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-27",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-27",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:10001-1003976655-S",
+  "titel": "Werkstudent:in / Praktikant:in (d/w/m) Digitalisierung - Arbeitsicherheit",
+  "arbeitgeber": "Unilever D Holding GmbH",
+  "ort": "Buxtehude (Niedersachsen)",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003976655-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "teilzeit",
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-06",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-18",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
   "id": "ba:13348-1657028-1-S",
   "titel": "Praktikum im Bereich Airline-Logistik bei der Lufthansa Group",
   "arbeitgeber": "Lufthansa Technik AG",
@@ -1099,7 +1006,7 @@
   "veroeffentlicht": "2026-11-23",
   "frist": null,
   "zuerst_gesehen": "2026-11-23",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1123,7 +1030,7 @@
   "veroeffentlicht": "2026-11-06",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1147,7 +1054,7 @@
   "veroeffentlicht": "2026-11-06",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1171,7 +1078,7 @@
   "veroeffentlicht": "2026-11-26",
   "frist": null,
   "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1195,7 +1102,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1219,7 +1126,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1243,7 +1150,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1267,7 +1174,7 @@
   "veroeffentlicht": "2026-11-18",
   "frist": null,
   "zuerst_gesehen": "2026-11-23",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1291,7 +1198,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1316,7 +1223,7 @@
   "veroeffentlicht": "2026-11-11",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1340,7 +1247,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1364,7 +1271,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1388,7 +1295,7 @@
   "veroeffentlicht": "2026-11-18",
   "frist": null,
   "zuerst_gesehen": "2026-11-23",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1412,9 +1319,33 @@
   "veroeffentlicht": "2026-11-25",
   "frist": null,
   "zuerst_gesehen": "2026-11-25",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:20536-853e2pbb63-S",
+  "titel": "Wissenschaftliche*r Mitarbeiter*in am Institut für Thermische ...",
+  "arbeitgeber": "Technische Universität Hamburg",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-853e2pbb63-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-02",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-03",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung"
   ]
  },
  {
@@ -1436,7 +1367,7 @@
   "veroeffentlicht": "2026-11-24",
   "frist": null,
   "zuerst_gesehen": "2026-11-25",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1461,7 +1392,7 @@
   "veroeffentlicht": "2026-11-24",
   "frist": null,
   "zuerst_gesehen": "2026-11-24",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1486,7 +1417,7 @@
   "veroeffentlicht": "2026-11-05",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1510,7 +1441,7 @@
   "veroeffentlicht": "2026-11-18",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1535,7 +1466,7 @@
   "veroeffentlicht": "2026-11-18",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1559,7 +1490,7 @@
   "veroeffentlicht": "2026-11-18",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1583,7 +1514,7 @@
   "veroeffentlicht": "2026-11-17",
   "frist": null,
   "zuerst_gesehen": "2026-11-18",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1607,9 +1538,31 @@
   "veroeffentlicht": "2026-12-01",
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "unternehmen"
+  ]
+ },
+ {
+  "id": "bund:6739485",
+  "titel": "Referent*in als Data Scientist",
+  "arbeitgeber": "Bundesministerium für Arbeit und Soziales",
+  "ort": "Berlin",
+  "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Bundesministerium-fuer-Arbeit-und-Soziales/2026/12/6739485.html",
+  "quelle": "service.bund.de",
+  "typ": "weitere",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [],
+  "veroeffentlicht": "2026-12-02",
+  "frist": "2026-12-16",
+  "zuerst_gesehen": "2026-12-03",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "oeffentlich"
   ]
  },
  {
@@ -1629,7 +1582,7 @@
   "veroeffentlicht": "2026-12-01",
   "frist": "2026-12-27",
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "oeffentlich"
   ]
@@ -1651,9 +1604,33 @@
   "veroeffentlicht": "2026-11-17",
   "frist": "2026-12-16",
   "zuerst_gesehen": "2026-11-19",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "oeffentlich"
+  ]
+ },
+ {
+  "id": "leibniz:studentische-hilfskraft-mwdx-fuer-die-abteilung-praevention-und-evaluation",
+  "titel": "Studentische Hilfskraft (m/w/d/x) für die Abteilung „Prävention und Evaluation\"",
+  "arbeitgeber": "Leibniz-Institut für Präventionsforschung und Epidemiologie (BIPS), Bremen <!--",
+  "ort": "Bremen <!--",
+  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-mwdx-fuer-die-abteilung-praevention-und-evaluation",
+  "quelle": "Leibniz-Stellenportal",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Weitere Orte"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": null,
+  "frist": null,
+  "zuerst_gesehen": "2026-12-03",
+  "zuletzt_gesehen": "2026-12-03",
+  "arbeitgeber_typ": [
+   "forschung"
   ]
  },
  {
@@ -1673,7 +1650,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1695,7 +1672,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1717,7 +1694,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-28",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1741,7 +1718,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1765,7 +1742,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1787,7 +1764,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1811,7 +1788,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1833,7 +1810,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-02",
+  "zuletzt_gesehen": "2026-12-03",
   "arbeitgeber_typ": [
    "forschung"
   ]
