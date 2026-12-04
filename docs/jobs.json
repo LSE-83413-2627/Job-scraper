@@ -1,7 +1,7 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-03T06:05+01:00",
- "heute": "2026-12-03",
+ "aktualisiert": "2026-12-04T06:58+01:00",
+ "heute": "2026-12-04",
  "quellen": {
   "Arbeitsagentur": "ok",
   "service.bund.de": "ok",
@@ -10,6 +10,54 @@
   "DeZIM": "ok"
  },
  "jobs": [
+  {
+   "id": "ba:17031-00024402bec001-S",
+   "titel": "Doctoral researcher (f_m_x) – Seismic hazard and climate change",
+   "arbeitgeber": "GFZ Helmholtz-Zentrum für Geoforschung",
+   "ort": "Potsdam (Brandenburg)",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17031-00024402bec001-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "teilzeit"
+   ],
+   "veroeffentlicht": "2026-12-03",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-04",
+   "zuletzt_gesehen": "2026-12-04",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "leibniz:studentische-hilfskraft-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomisches-panel-soep",
+   "titel": "Studentische Hilfskraft (w/m/div) für die forschungsbasierte Infrastruktureinrichtung Sozio-oekonomisches Panel (SOEP)",
+   "arbeitgeber": "DIW Berlin - Deutsches Institut für Wirtschaftsforschung (DIW) <!--",
+   "ort": "",
+   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomisches-panel-soep",
+   "quelle": "Leibniz-Stellenportal",
+   "typ": "werkstudent",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "teilzeit"
+   ],
+   "veroeffentlicht": null,
+   "frist": null,
+   "zuerst_gesehen": "2026-12-04",
+   "zuletzt_gesehen": "2026-12-04",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
   {
    "id": "ba:12465-1659920-1-S",
    "titel": "Research Scientist – Large Language Models & Reasoning (f/m/d)",
@@ -29,7 +77,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -53,7 +101,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -77,7 +125,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -99,7 +147,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": "2026-12-16",
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "oeffentlich"
    ]
@@ -123,7 +171,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -148,7 +196,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -172,7 +220,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -196,7 +244,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -218,7 +266,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": "2026-12-27",
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "oeffentlich"
    ]
@@ -240,7 +288,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -262,33 +310,9 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
-   ]
-  },
-  {
-   "id": "ba:13348-1659069-1-S",
-   "titel": "Praktikum im Bereich Engineering & Project Management – Aufbau einer neuen Engine MRO Organisation",
-   "arbeitgeber": "Lufthansa Technik AG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1659069-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "praktikum",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-30",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-30",
-   "zuletzt_gesehen": "2026-11-30",
-   "arbeitgeber_typ": [
-    "unternehmen"
    ]
   },
   {
@@ -310,7 +334,7 @@
    "veroeffentlicht": "2026-11-30",
    "frist": null,
    "zuerst_gesehen": "2026-11-30",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -334,7 +358,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -356,7 +380,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -380,7 +404,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -428,7 +452,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -452,7 +476,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -476,7 +500,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -500,7 +524,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -524,7 +548,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -549,7 +573,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -573,7 +597,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -597,7 +621,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -621,7 +645,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -645,7 +669,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -669,7 +693,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -693,7 +717,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -717,7 +741,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -741,7 +765,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -765,7 +789,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -787,7 +811,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -811,7 +835,7 @@
    "veroeffentlicht": "2026-11-25",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -859,7 +883,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -884,7 +908,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-24",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -908,7 +932,7 @@
    "veroeffentlicht": "2026-11-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -932,7 +956,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -956,31 +980,9 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
-   ]
-  },
-  {
-   "id": "mpg:27057336",
-   "titel": "PhD Student (m/f/d) | Community ecology, stone tool use and social behavior in gracile capuchin monkeys",
-   "arbeitgeber": "Max-Planck-Gesellschaft",
-   "ort": "",
-   "url": "https://www.mpg.de/27057336/phd-student-m-f-d-community-ecology-stone-tool-use-and-social-behavior-in-gracile-capuchin-monkeys",
-   "quelle": "Max-Planck-Gesellschaft",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Weitere Orte"
-   ],
-   "arbeitszeit": [],
-   "veroeffentlicht": "2026-10-23",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-11-30",
-   "arbeitgeber_typ": [
-    "forschung"
    ]
   },
   {
@@ -1002,7 +1004,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1026,7 +1028,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1048,7 +1050,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1072,7 +1074,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1096,7 +1098,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-20",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1145,7 +1147,7 @@
    "veroeffentlicht": "2026-11-19",
    "frist": null,
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1167,33 +1169,9 @@
    "veroeffentlicht": "2026-11-17",
    "frist": "2026-12-16",
    "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "oeffentlich"
-   ]
-  },
-  {
-   "id": "ba:10001-1004031064-S",
-   "titel": "Wissenschaftliche*r Mitarbeiter*in (w/m/div)",
-   "arbeitgeber": "Deutsches Institut für Wirtschaftsforschung e.V.",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004031064-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-11-18",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-30",
-   "arbeitgeber_typ": [
-    "forschung"
    ]
   },
   {
@@ -1216,7 +1194,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -1241,7 +1219,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1266,7 +1244,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1290,7 +1268,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1314,7 +1292,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1338,33 +1316,9 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:20536-feya4nhfug-S",
-   "titel": "Wissenschaftliche*r Mitarbeiter*in für das Institut Verkehrspl...",
-   "arbeitgeber": "Technische Universität Hamburg",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-feya4nhfug-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-16",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-30",
-   "arbeitgeber_typ": [
-    "forschung"
    ]
   },
   {
@@ -1386,7 +1340,7 @@
    "veroeffentlicht": "2026-11-16",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1440,30 +1394,6 @@
    ]
   },
   {
-   "id": "ba:12462-1649681-1-S",
-   "titel": "Praktikant Projektmanagement bei BMW Motorrad (w/m/x)",
-   "arbeitgeber": "BMW AG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1649681-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "praktikum",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-11",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-30",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
    "id": "ba:15794-471863_50541-1-S",
    "titel": "Trainee Cloud & Data - Dein Einstieg in Artificial Intelligence & Data (m/w/d)",
    "arbeitgeber": "Deloitte GmbH",
@@ -1482,7 +1412,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1507,33 +1437,9 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:10001-1003990884-S",
-   "titel": "Studentische:r Mitarbeiter:in (m/w/d) - Bereich Transfer und Dialog",
-   "arbeitgeber": "Weizenbaum-Institut e. V.",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003990884-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "werkstudent",
-   "remote": true,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-11-10",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-30",
-   "arbeitgeber_typ": [
-    "forschung"
    ]
   },
   {
@@ -1627,7 +1533,7 @@
    "veroeffentlicht": "2026-11-09",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1651,7 +1557,7 @@
    "veroeffentlicht": "2026-11-09",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1676,7 +1582,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1700,7 +1606,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1724,31 +1630,7 @@
    "veroeffentlicht": "2026-11-06",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:20965-2371020-S",
-   "titel": "Werkstudent*in Datenanalyse & Programmierung im Umweltbereich (m/w/d)",
-   "arbeitgeber": "Hamburg Port Authority AÖR",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20965-2371020-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-11-05",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-30",
+   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1798,30 +1680,6 @@
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
    "zuletzt_gesehen": "2026-12-03",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:13509-000021116b4001-S",
-   "titel": "Praktikant Cognitive Science & Decision Intelligence (m/w/d)",
-   "arbeitgeber": "BWI GmbH",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13509-000021116b4001-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "praktikum",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-02",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-11-30",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
