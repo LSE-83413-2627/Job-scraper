@@ -1,23 +1,23 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-06T15:27+01:00",
- "heute": "2026-12-06",
+ "aktualisiert": "2026-12-07T18:03+01:00",
+ "heute": "2026-12-07",
  "quellen": {
   "Arbeitsagentur": "ok",
-  "service.bund.de": "ok",
+  "service.bund.de": "fehler",
   "Leibniz-Stellenportal": "ok",
   "Max-Planck-Gesellschaft": "ok",
   "DeZIM": "ok"
  },
  "jobs": [
   {
-   "id": "ba:13884-347076-S",
-   "titel": "Werkstudent:in (m/w/d) Research und Datenanalyse",
-   "arbeitgeber": "Bernstein Group",
+   "id": "ba:12288-5019291492-S",
+   "titel": "Doktorand Predictive Analytics als Analyst / Consultant (w|m|d) | findic",
+   "arbeitgeber": "findic",
    "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-347076-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019291492-S",
    "quelle": "Arbeitsagentur",
-   "typ": "werkstudent",
+   "typ": "phd",
    "remote": false,
    "land": "Deutschland",
    "regionen": [
@@ -26,22 +26,22 @@
    "arbeitszeit": [
     "vollzeit"
    ],
-   "veroeffentlicht": "2026-12-04",
+   "veroeffentlicht": "2026-12-07",
    "frist": null,
-   "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuerst_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
-    "unternehmen"
+    "forschung"
    ]
   },
   {
-   "id": "ba:12122-988280352-S",
-   "titel": "Datenassistent (m/w/d)",
-   "arbeitgeber": "persona service AG & Co.KG Niederlassung Chemnitz-Nord",
+   "id": "ba:12288-5019289278-S",
+   "titel": "Doktorand Graph Intelligence & Agentic Graph RAG als Analyst / Consultant (w|m|d) | findic",
+   "arbeitgeber": "findic",
    "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988280352-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019289278-S",
    "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
+   "typ": "phd",
    "remote": false,
    "land": "Deutschland",
    "regionen": [
@@ -50,12 +50,12 @@
    "arbeitszeit": [
     "vollzeit"
    ],
-   "veroeffentlicht": "2026-12-04",
+   "veroeffentlicht": "2026-12-07",
    "frist": null,
-   "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuerst_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
-    "unternehmen"
+    "forschung"
    ]
   },
   {
@@ -111,6 +111,54 @@
    ]
   },
   {
+   "id": "ba:13884-347076-S",
+   "titel": "Werkstudent:in (m/w/d) Research und Datenanalyse",
+   "arbeitgeber": "Bernstein Group",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13884-347076-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "werkstudent",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-04",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-05",
+   "zuletzt_gesehen": "2026-12-07",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:12122-988280352-S",
+   "titel": "Datenassistent (m/w/d)",
+   "arbeitgeber": "persona service AG & Co.KG Niederlassung Chemnitz-Nord",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988280352-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-04",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-05",
+   "zuletzt_gesehen": "2026-12-07",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
    "id": "leibniz:studentische-hilfskraft-forschungsgruppe-varieties-of-reproduction-regimes-mwd",
    "titel": "Studentische Hilfskraft Forschungsgruppe Varieties of Reproduction Regimes (m/w/d)",
    "arbeitgeber": "Wissenschaftszentrum Berlin für Sozialforschung (WZB) <!--",
@@ -129,7 +177,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -153,7 +201,7 @@
    "veroeffentlicht": "2026-12-03",
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -177,79 +225,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-06",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "ba:12465-1659920-1-S",
-   "titel": "Research Scientist – Large Language Models & Reasoning (f/m/d)",
-   "arbeitgeber": "Siemens AG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659920-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-02",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-06",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:20536-5n448wdzx2-S",
-   "titel": "Research Associate (m/f/d) at the Institute of Applied Polymer...",
-   "arbeitgeber": "Technische Universität Hamburg",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-5n448wdzx2-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-12-02",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-06",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "ba:20536-853e2pbb63-S",
-   "titel": "Wissenschaftliche*r Mitarbeiter*in am Institut für Thermische ...",
-   "arbeitgeber": "Technische Universität Hamburg",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-853e2pbb63-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-02",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -277,6 +253,78 @@
    ]
   },
   {
+   "id": "ba:12465-1659920-1-S",
+   "titel": "Research Scientist – Large Language Models & Reasoning (f/m/d)",
+   "arbeitgeber": "Siemens AG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659920-1-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-02",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-07",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:20536-5n448wdzx2-S",
+   "titel": "Research Associate (m/f/d) at the Institute of Applied Polymer...",
+   "arbeitgeber": "Technische Universität Hamburg",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-5n448wdzx2-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "teilzeit"
+   ],
+   "veroeffentlicht": "2026-12-02",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-07",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "ba:20536-853e2pbb63-S",
+   "titel": "Wissenschaftliche*r Mitarbeiter*in am Institut für Thermische ...",
+   "arbeitgeber": "Technische Universität Hamburg",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-853e2pbb63-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-02",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-07",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
    "id": "leibniz:studentische-hilfskraft-mwdx-fuer-die-abteilung-praevention-und-evaluation",
    "titel": "Studentische Hilfskraft (m/w/d/x) für die Abteilung „Prävention und Evaluation\"",
    "arbeitgeber": "Leibniz-Institut für Präventionsforschung und Epidemiologie (BIPS), Bremen <!--",
@@ -295,82 +343,9 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
-   ]
-  },
-  {
-   "id": "ba:20634-01517581-S",
-   "titel": "Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)",
-   "arbeitgeber": "Robert Koch-Institut",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20634-01517581-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": true,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit",
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-01",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-06",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "ba:10001-1004095567-S",
-   "titel": "wissenschaftliche/r Mitarbeiter/in (m/w/d) “ im Themenbereich „Nachhaltiges Lieferkettenmanagement“",
-   "arbeitgeber": "Hochschule für Wirtschaft und Recht Personalbüro",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004095567-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": true,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-12-01",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-06",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "ba:17700-0069117887-S",
-   "titel": "Trainee (all genders) IT-Service Management / Consulting",
-   "arbeitgeber": "DATAGROUP Hamburg GmbH",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17700-0069117887-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "trainee",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-01",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-06",
-   "arbeitgeber_typ": [
-    "unternehmen"
    ]
   },
   {
@@ -396,6 +371,79 @@
    ]
   },
   {
+   "id": "ba:20634-01517581-S",
+   "titel": "Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)",
+   "arbeitgeber": "Robert Koch-Institut",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20634-01517581-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": true,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "teilzeit",
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-01",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-07",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "ba:10001-1004095567-S",
+   "titel": "wissenschaftliche/r Mitarbeiter/in (m/w/d) “ im Themenbereich „Nachhaltiges Lieferkettenmanagement“",
+   "arbeitgeber": "Hochschule für Wirtschaft und Recht Personalbüro",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004095567-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": true,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "teilzeit"
+   ],
+   "veroeffentlicht": "2026-12-01",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-07",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "ba:17700-0069117887-S",
+   "titel": "Trainee (all genders) IT-Service Management / Consulting",
+   "arbeitgeber": "DATAGROUP Hamburg GmbH",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17700-0069117887-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "trainee",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-01",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-02",
+   "zuletzt_gesehen": "2026-12-07",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
    "id": "leibniz:wissenschaftlicher-mitarbeiterin-mwd-fuer-das-projekt-glopol-global-polarization",
    "titel": "Wissenschaftliche*r Mitarbeiter*in (m/w/d) für das Projekt GLOPOL „Global Polarization“",
    "arbeitgeber": "PRIF - Leibniz-Institut für Friedens- und Konfliktforschung, Frankfurt am Main <!--",
@@ -412,7 +460,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -434,7 +482,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -458,7 +506,7 @@
    "veroeffentlicht": "2026-11-30",
    "frist": null,
    "zuerst_gesehen": "2026-11-30",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -482,7 +530,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -504,7 +552,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -528,7 +576,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -600,7 +648,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -624,7 +672,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -648,7 +696,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -673,7 +721,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -697,7 +745,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -721,7 +769,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -745,7 +793,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -769,7 +817,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -793,7 +841,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -817,7 +865,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -841,7 +889,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -865,7 +913,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -889,7 +937,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -911,7 +959,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -935,7 +983,7 @@
    "veroeffentlicht": "2026-11-25",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -959,7 +1007,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -984,7 +1032,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-24",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1008,7 +1056,7 @@
    "veroeffentlicht": "2026-11-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1032,7 +1080,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1056,7 +1104,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1080,7 +1128,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1104,7 +1152,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1126,7 +1174,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1150,7 +1198,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1174,31 +1222,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-20",
-   "zuletzt_gesehen": "2026-12-06",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:12122-984823891-S",
-   "titel": "Datenassistent (m/w/d)",
-   "arbeitgeber": "persona service AG & Co.KG Niederlassung Chemnitz-Nord",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-984823891-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-19",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-19",
-   "zuletzt_gesehen": "2026-12-03",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1270,7 +1294,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -1278,7 +1302,7 @@
   },
   {
    "id": "ba:18989-891233324-S",
-   "titel": "Trainee SAP Public Sector (w/m/d)",
+   "titel": "Trainee SAP Data Analytics & AI - Public Sector (w/m/d)",
    "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
    "ort": "Berlin",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-891233324-S",
@@ -1295,7 +1319,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1320,14 +1344,14 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
   },
   {
    "id": "ba:18989-984541861-S",
-   "titel": "Trainee SAP Public Sector (w/m/d)",
+   "titel": "Trainee SAP Data Analytics & AI - Public Sector (w/m/d)",
    "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
    "ort": "Hamburg",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984541861-S",
@@ -1344,7 +1368,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1368,7 +1392,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1392,7 +1416,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1416,57 +1440,9 @@
    "veroeffentlicht": "2026-11-16",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:12288-4996082313-S",
-   "titel": "Doktorand Predictive Analytics als Analyst / Consultant (w|m|d) | findic",
-   "arbeitgeber": "findic",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996082313-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-12",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "ba:12288-4996073275-S",
-   "titel": "Doktorand Graph Intelligence & Agentic Graph RAG als Analyst / Consultant (w|m|d) | findic",
-   "arbeitgeber": "findic",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-4996073275-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-12",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
-   "arbeitgeber_typ": [
-    "forschung"
    ]
   },
   {
@@ -1488,7 +1464,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1513,7 +1489,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-06",
+   "zuletzt_gesehen": "2026-12-07",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1635,31 +1611,6 @@
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
    "zuletzt_gesehen": "2026-12-04",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:10001-1003967804-S",
-   "titel": "Trainee IT Consulting w/m/d - Datacenter",
-   "arbeitgeber": "Computacenter AG & Co. oHG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003967804-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "trainee",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin",
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-05",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-03",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
