@@ -1,7 +1,7 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-07T18:03+01:00",
- "heute": "2026-12-07",
+ "aktualisiert": "2026-12-08T17:46+01:00",
+ "heute": "2026-12-08",
  "quellen": {
   "Arbeitsagentur": "ok",
   "service.bund.de": "fehler",
@@ -10,6 +10,176 @@
   "DeZIM": "ok"
  },
  "jobs": [
+  {
+   "id": "ba:20354-1652516-3-S",
+   "titel": "Promovierte*r wissenschaftliche*r Mitarbeiter*in (m/w/d) der Fachrichtung Robotik, Informatik,...",
+   "arbeitgeber": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20354-1652516-3-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "teilzeit",
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-08",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "forschung",
+    "oeffentlich"
+   ]
+  },
+  {
+   "id": "ba:13151-1661793-1-S",
+   "titel": "Student*in für Masterarbeit Lean Management",
+   "arbeitgeber": "Mercedes-Benz Group AG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661793-1-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "praktikum",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-08",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-988940581-S",
+   "titel": "Consultant Data Management - Financial Services (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988940581-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-08",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-988940708-S",
+   "titel": "Consultant Data Management - Financial Services (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988940708-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-08",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:13635-d9eec5f8_JB5311828-S",
+   "titel": "Trainee Software Development – AI & Automation (d/m/w)",
+   "arbeitgeber": "Listan GmbH",
+   "ort": "Glinde, Kreis Stormarn (Schleswig_Holstein)",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-d9eec5f8_JB5311828-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "trainee",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-08",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-986960560-S",
+   "titel": "Consultant Risikomanagement Financial Services (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960560-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-986960569-S",
+   "titel": "Consultant Risikomanagement Financial Services (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-986960569-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-11-27",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
   {
    "id": "ba:12288-5019291492-S",
    "titel": "Doktorand Predictive Analytics als Analyst / Consultant (w|m|d) | findic",
@@ -29,7 +199,7 @@
    "veroeffentlicht": "2026-12-07",
    "frist": null,
    "zuerst_gesehen": "2026-12-07",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -53,7 +223,7 @@
    "veroeffentlicht": "2026-12-07",
    "frist": null,
    "zuerst_gesehen": "2026-12-07",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -129,7 +299,7 @@
    "veroeffentlicht": "2026-12-04",
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -153,7 +323,7 @@
    "veroeffentlicht": "2026-12-04",
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -177,7 +347,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -201,7 +371,7 @@
    "veroeffentlicht": "2026-12-03",
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -225,7 +395,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -271,7 +441,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -295,7 +465,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -319,7 +489,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -343,7 +513,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -390,7 +560,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -414,7 +584,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -438,7 +608,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -460,7 +630,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -482,7 +652,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -506,7 +676,7 @@
    "veroeffentlicht": "2026-11-30",
    "frist": null,
    "zuerst_gesehen": "2026-11-30",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -530,7 +700,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -552,7 +722,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -576,7 +746,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -648,7 +818,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -672,7 +842,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -696,7 +866,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -721,7 +891,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -745,7 +915,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -769,7 +939,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -793,7 +963,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -817,7 +987,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -841,7 +1011,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -865,7 +1035,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -889,7 +1059,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -913,7 +1083,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -937,7 +1107,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -959,7 +1129,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -983,7 +1153,7 @@
    "veroeffentlicht": "2026-11-25",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1007,7 +1177,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1032,7 +1202,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-24",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1056,7 +1226,7 @@
    "veroeffentlicht": "2026-11-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1080,7 +1250,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1104,57 +1274,9 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
-   ]
-  },
-  {
-   "id": "leibniz:studentische-hilfskraft-mwd-als-unterstuetzung-von-forschungsprojekten-zur-geschichte-von-wirtschaftspolitik-unternehmen-und-moralischer-oekonomie",
-   "titel": "Studentische Hilfskraft (m/w/d) als Unterstützung von Forschungsprojekten zur Geschichte von Wirtschaftspolitik, Unternehmen und moralischer Ökonomie",
-   "arbeitgeber": "Leibniz-Zentrum für Zeithistorische Forschung Potsdam (ZZF) <!--",
-   "ort": "",
-   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-mwd-als-unterstuetzung-von-forschungsprojekten-zur-geschichte-von-wirtschaftspolitik-unternehmen-und-moralischer-oekonomie",
-   "quelle": "Leibniz-Stellenportal",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Weitere Orte"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-07",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "leibniz:studentische-hilfskraft-wmd-fuer-das-justiziariat-des-ifo-instituts",
-   "titel": "Studentische Hilfskraft (w/m/d) für das Justiziariat des ifo Instituts",
-   "arbeitgeber": "ifo Institut Leibniz-Institut für Wirtschaftsforschung an der Universität München e. V. (ifo) <!--",
-   "ort": "",
-   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-wmd-fuer-das-justiziariat-des-ifo-instituts",
-   "quelle": "Leibniz-Stellenportal",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Weitere Orte"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-07",
-   "arbeitgeber_typ": [
-    "forschung"
    ]
   },
   {
@@ -1180,6 +1302,54 @@
    ]
   },
   {
+   "id": "leibniz:studentische-hilfskraft-mwd-als-unterstuetzung-von-forschungsprojekten-zur-geschichte-von-wirtschaftspolitik-unternehmen-und-moralischer-oekonomie",
+   "titel": "Studentische Hilfskraft (m/w/d) als Unterstützung von Forschungsprojekten zur Geschichte von Wirtschaftspolitik, Unternehmen und moralischer Ökonomie",
+   "arbeitgeber": "Leibniz-Zentrum für Zeithistorische Forschung Potsdam (ZZF) <!--",
+   "ort": "",
+   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-mwd-als-unterstuetzung-von-forschungsprojekten-zur-geschichte-von-wirtschaftspolitik-unternehmen-und-moralischer-oekonomie",
+   "quelle": "Leibniz-Stellenportal",
+   "typ": "werkstudent",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Weitere Orte"
+   ],
+   "arbeitszeit": [
+    "teilzeit"
+   ],
+   "veroeffentlicht": null,
+   "frist": null,
+   "zuerst_gesehen": "2026-11-21",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "leibniz:studentische-hilfskraft-wmd-fuer-das-justiziariat-des-ifo-instituts",
+   "titel": "Studentische Hilfskraft (w/m/d) für das Justiziariat des ifo Instituts",
+   "arbeitgeber": "ifo Institut Leibniz-Institut für Wirtschaftsforschung an der Universität München e. V. (ifo) <!--",
+   "ort": "",
+   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-wmd-fuer-das-justiziariat-des-ifo-instituts",
+   "quelle": "Leibniz-Stellenportal",
+   "typ": "werkstudent",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Weitere Orte"
+   ],
+   "arbeitszeit": [
+    "teilzeit"
+   ],
+   "veroeffentlicht": null,
+   "frist": null,
+   "zuerst_gesehen": "2026-11-21",
+   "zuletzt_gesehen": "2026-12-08",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
    "id": "seite:DeZIM:aHR0cHM6Ly93d3cuZGV6aW0taW5zdGl0dXQuZGUvam9icy9z",
    "titel": "Studentische*r Mitarbeiter*in (m/w/d/k. A.)",
    "arbeitgeber": "Deutsches Zentrum für Integrations- und Migrationsforschung (DeZIM)",
@@ -1198,7 +1368,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1222,7 +1392,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-20",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1294,7 +1464,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -1319,7 +1489,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1344,7 +1514,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1368,7 +1538,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1392,7 +1562,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1416,7 +1586,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1440,7 +1610,7 @@
    "veroeffentlicht": "2026-11-16",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1464,7 +1634,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1489,7 +1659,7 @@
    "veroeffentlicht": "2026-11-11",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-07",
+   "zuletzt_gesehen": "2026-12-08",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1538,79 +1708,6 @@
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
    "zuletzt_gesehen": "2026-12-05",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:10001-1003976655-S",
-   "titel": "Werkstudent:in / Praktikant:in (d/w/m) Digitalisierung - Arbeitsicherheit",
-   "arbeitgeber": "Unilever D Holding GmbH",
-   "ort": "Buxtehude (Niedersachsen)",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003976655-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "teilzeit",
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-06",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-04",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:13348-1651478-1-S",
-   "titel": "Praktikum im Bereich Product Engineering Power Generation",
-   "arbeitgeber": "Lufthansa Technik AG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651478-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "praktikum",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-06",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-04",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:13348-1651693-1-S",
-   "titel": "Praktikum Operational Excellence & Business Intelligence",
-   "arbeitgeber": "Lufthansa Technik AG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1651693-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "praktikum",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-06",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-04",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
