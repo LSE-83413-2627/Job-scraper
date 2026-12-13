@@ -1,7 +1,7 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-12T21:46+01:00",
- "heute": "2026-12-12",
+ "aktualisiert": "2026-12-13T20:57+01:00",
+ "heute": "2026-12-13",
  "quellen": {
   "Arbeitsagentur": "ok",
   "service.bund.de": "fehler",
@@ -29,7 +29,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -53,7 +53,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -78,7 +78,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -102,7 +102,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -126,7 +126,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -150,7 +150,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -174,7 +174,7 @@
    "veroeffentlicht": "2026-12-10",
    "frist": null,
    "zuerst_gesehen": "2026-12-10",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -198,7 +198,7 @@
    "veroeffentlicht": "2026-12-09",
    "frist": null,
    "zuerst_gesehen": "2026-12-09",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -220,7 +220,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-09",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -270,7 +270,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -294,7 +294,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -318,7 +318,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -342,7 +342,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -366,7 +366,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -390,57 +390,9 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:12288-5019291492-S",
-   "titel": "Doktorand Predictive Analytics als Analyst / Consultant (w|m|d) | findic",
-   "arbeitgeber": "findic",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019291492-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-07",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-07",
-   "zuletzt_gesehen": "2026-12-09",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "ba:12288-5019289278-S",
-   "titel": "Doktorand Graph Intelligence & Agentic Graph RAG als Analyst / Consultant (w|m|d) | findic",
-   "arbeitgeber": "findic",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5019289278-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-07",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-07",
-   "zuletzt_gesehen": "2026-12-09",
-   "arbeitgeber_typ": [
-    "forschung"
    ]
   },
   {
@@ -462,7 +414,7 @@
    "veroeffentlicht": "2026-12-04",
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -486,7 +438,7 @@
    "veroeffentlicht": "2026-12-04",
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -510,7 +462,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -534,7 +486,7 @@
    "veroeffentlicht": "2026-12-03",
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -558,7 +510,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -604,7 +556,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -628,7 +580,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -652,7 +604,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -676,7 +628,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -723,7 +675,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -747,7 +699,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -771,7 +723,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -793,7 +745,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -815,7 +767,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -839,7 +791,7 @@
    "veroeffentlicht": "2026-11-30",
    "frist": null,
    "zuerst_gesehen": "2026-11-30",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -863,7 +815,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -885,33 +837,9 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
-   ]
-  },
-  {
-   "id": "ba:12465-1656071-1-S",
-   "titel": "Working Student (f/m/d) R&D Digitalization & AI Infrastructure",
-   "arbeitgeber": "Siemens AG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1656071-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-12-02",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-09",
-   "arbeitgeber_typ": [
-    "unternehmen"
    ]
   },
   {
@@ -957,7 +885,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -981,7 +909,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1005,7 +933,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1030,7 +958,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1054,7 +982,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1078,7 +1006,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1102,7 +1030,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1126,7 +1054,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1150,7 +1078,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1174,7 +1102,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1198,7 +1126,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1222,7 +1150,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1244,7 +1172,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1268,7 +1196,7 @@
    "veroeffentlicht": "2026-11-25",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1292,7 +1220,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1317,7 +1245,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-24",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1341,7 +1269,7 @@
    "veroeffentlicht": "2026-11-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1365,7 +1293,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1389,7 +1317,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1437,7 +1365,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1461,7 +1389,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1485,7 +1413,7 @@
    "veroeffentlicht": "2026-11-20",
    "frist": null,
    "zuerst_gesehen": "2026-11-20",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1532,7 +1460,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -1557,7 +1485,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1582,7 +1510,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1606,7 +1534,7 @@
    "veroeffentlicht": "2026-11-18",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1630,7 +1558,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1654,7 +1582,7 @@
    "veroeffentlicht": "2026-11-17",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-12",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1678,56 +1606,7 @@
    "veroeffentlicht": "2026-11-16",
    "frist": null,
    "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-12",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:15794-471863_50541-1-S",
-   "titel": "Trainee Cloud & Data - Dein Einstieg in Artificial Intelligence & Data (m/w/d)",
-   "arbeitgeber": "Deloitte GmbH",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471863_50541-1-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "trainee",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-11",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-09",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:10001-1003998273-S",
-   "titel": "Datenanalystinnen/Datenanalysten (m/w/d)",
-   "arbeitgeber": "BG BAU BG der Bauwirtschaft",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003998273-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": true,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit",
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-11",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-09",
+   "zuletzt_gesehen": "2026-12-13",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
