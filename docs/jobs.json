@@ -1,6 +1,6 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-16T02:14+01:00",
+ "aktualisiert": "2026-12-16T16:59+01:00",
  "heute": "2026-12-16",
  "quellen": {
   "Arbeitsagentur": "ok",
@@ -10,6 +10,30 @@
   "DeZIM": "ok"
  },
  "jobs": [
+  {
+   "id": "ba:12288-5022063707-S",
+   "titel": "Quereinsteiger Data Analyst (m/w/d)",
+   "arbeitgeber": "StackFuel GmbH",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022063707-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-15",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-16",
+   "zuletzt_gesehen": "2026-12-16",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
   {
    "id": "ba:12288-5021708378-S",
    "titel": "Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)",
@@ -25,30 +49,6 @@
    ],
    "arbeitszeit": [
     "teilzeit",
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-15",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-16",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:12288-5022063707-S",
-   "titel": "Quereinsteiger Data Analyst (m/w/d)",
-   "arbeitgeber": "StackFuel GmbH",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022063707-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
     "vollzeit"
    ],
    "veroeffentlicht": "2026-12-15",
@@ -102,6 +102,28 @@
     "teilzeit"
    ],
    "veroeffentlicht": "2026-12-15",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-16",
+   "zuletzt_gesehen": "2026-12-16",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "leibniz:wissenschaftlicher-mitarbeiterin-fuer-transferprozesse-und-laenderkooperationen",
+   "titel": "Wissenschaftliche*r Mitarbeiter*in für Transferprozesse und Länderkooperationen",
+   "arbeitgeber": "DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation, Frankfurt am Main <!--",
+   "ort": "Frankfurt am Main <!--",
+   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/wissenschaftlicher-mitarbeiterin-fuer-transferprozesse-und-laenderkooperationen",
+   "quelle": "Leibniz-Stellenportal",
+   "typ": "phd",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Weitere Orte"
+   ],
+   "arbeitszeit": [],
+   "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-16",
    "zuletzt_gesehen": "2026-12-16",

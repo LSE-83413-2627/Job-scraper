@@ -358,6 +358,54 @@
   ]
  },
  {
+  "id": "ba:12288-5022063707-S",
+  "titel": "Quereinsteiger Data Analyst (m/w/d)",
+  "arbeitgeber": "StackFuel GmbH",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022063707-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-15",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-16",
+  "zuletzt_gesehen": "2026-12-16",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "leibniz:studentische-hilfskraft-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomisches-panel-soep",
+  "titel": "Studentische Hilfskraft (w/m/div) für die forschungsbasierte Infrastruktureinrichtung Sozio-oekonomisches Panel (SOEP)",
+  "arbeitgeber": "DIW Berlin - Deutsches Institut für Wirtschaftsforschung (DIW) <!--",
+  "ort": "",
+  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomisches-panel-soep",
+  "quelle": "Leibniz-Stellenportal",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": null,
+  "frist": null,
+  "zuerst_gesehen": "2026-12-04",
+  "zuletzt_gesehen": "2026-12-16",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
   "id": "ba:12288-5021708378-S",
   "titel": "Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)",
   "arbeitgeber": "Schleswig-Holstein Netz GmbH",
@@ -455,24 +503,25 @@
   ]
  },
  {
-  "id": "ba:12288-5022063707-S",
-  "titel": "Quereinsteiger Data Analyst (m/w/d)",
-  "arbeitgeber": "StackFuel GmbH",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022063707-S",
+  "id": "ba:11956-3105411796943600-S",
+  "titel": "mgm technology partners GmbH: (Junior) Consultant Change Management Schwerpunkt Datenanalyse (m/w/d)",
+  "arbeitgeber": "mgm consulting partners Gmbh",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3105411796943600-S",
   "quelle": "Arbeitsagentur",
   "typ": "einstieg",
-  "remote": false,
+  "remote": true,
   "land": "Deutschland",
   "regionen": [
+   "Berlin",
    "Hamburg"
   ],
   "arbeitszeit": [
    "vollzeit"
   ],
-  "veroeffentlicht": "2026-12-15",
+  "veroeffentlicht": "2026-12-11",
   "frist": null,
-  "zuerst_gesehen": "2026-12-16",
+  "zuerst_gesehen": "2026-12-11",
   "zuletzt_gesehen": "2026-12-16",
   "arbeitgeber_typ": [
    "unternehmen"
@@ -908,31 +957,6 @@
   "veroeffentlicht": "2026-11-26",
   "frist": null,
   "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-16",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:11956-3105411796943600-S",
-  "titel": "mgm technology partners GmbH: (Junior) Consultant Change Management Schwerpunkt Datenanalyse (m/w/d)",
-  "arbeitgeber": "mgm consulting partners Gmbh",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3105411796943600-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": true,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin",
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-12-11",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-11",
   "zuletzt_gesehen": "2026-12-16",
   "arbeitgeber_typ": [
    "unternehmen"
@@ -1420,6 +1444,28 @@
   ]
  },
  {
+  "id": "leibniz:wissenschaftlicher-mitarbeiterin-fuer-transferprozesse-und-laenderkooperationen",
+  "titel": "Wissenschaftliche*r Mitarbeiter*in für Transferprozesse und Länderkooperationen",
+  "arbeitgeber": "DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation, Frankfurt am Main <!--",
+  "ort": "Frankfurt am Main <!--",
+  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/wissenschaftlicher-mitarbeiterin-fuer-transferprozesse-und-laenderkooperationen",
+  "quelle": "Leibniz-Stellenportal",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Weitere Orte"
+  ],
+  "arbeitszeit": [],
+  "veroeffentlicht": null,
+  "frist": null,
+  "zuerst_gesehen": "2026-12-16",
+  "zuletzt_gesehen": "2026-12-16",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
   "id": "leibniz:studentische-hilfskraft-mwd-im-hr-bereich",
   "titel": "Studentische Hilfskraft (m/w/d) im HR-Bereich",
   "arbeitgeber": "PRIF - Leibniz-Institut für Friedens- und Konfliktforschung, Frankfurt am Main <!--",
@@ -1484,30 +1530,6 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-05",
-  "zuletzt_gesehen": "2026-12-16",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "leibniz:studentische-hilfskraft-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomisches-panel-soep",
-  "titel": "Studentische Hilfskraft (w/m/div) für die forschungsbasierte Infrastruktureinrichtung Sozio-oekonomisches Panel (SOEP)",
-  "arbeitgeber": "DIW Berlin - Deutsches Institut für Wirtschaftsforschung (DIW) <!--",
-  "ort": "",
-  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomisches-panel-soep",
-  "quelle": "Leibniz-Stellenportal",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": null,
-  "frist": null,
-  "zuerst_gesehen": "2026-12-04",
   "zuletzt_gesehen": "2026-12-16",
   "arbeitgeber_typ": [
    "forschung"
