@@ -214,127 +214,6 @@
   ]
  },
  {
-  "id": "ba:12811-2399696-S",
-  "titel": "Werkstudent Data Science (m/w/d),Berlin,Dortmund,Düsseldorf",
-  "arbeitgeber": "Materna Information & Communications SE",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399696-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-12-17",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-18",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:12288-5021708378-S",
-  "titel": "Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)",
-  "arbeitgeber": "Schleswig-Holstein Netz GmbH",
-  "ort": "Quickborn, Kreis Pinneberg (Schleswig_Holstein)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021708378-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "teilzeit",
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-12-15",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-16",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:13151-1663584-1-S",
-  "titel": "Werkstudent*in Retailsteuerung Neufahrzeuge",
-  "arbeitgeber": "Mercedes-Benz Group AG",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1663584-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-12-17",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:11937-37528_60198-1-S",
-  "titel": "Praktikum Business Intelligence & Data Analyitics - BI Reporting maxingvest (m/w/d)",
-  "arbeitgeber": "Tchibo GmbH Abteilung HRO/HRO-P",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-37528_60198-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "praktikum",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-12-17",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-17",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:12122-988280352-S",
-  "titel": "Datenassistent (m/w/d)",
-  "arbeitgeber": "persona service AG & Co.KG Niederlassung Chemnitz-Nord",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988280352-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-12-04",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-05",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
   "id": "ba:20478-2381830-S",
   "titel": "Consultant Digital Analytics & Optimization (m/w/d)",
   "arbeitgeber": "Deutsche Telekom MMS GmbH",
@@ -353,178 +232,6 @@
   "veroeffentlicht": "2026-11-20",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:11956-3105411796943600-S",
-  "titel": "mgm technology partners GmbH: (Junior) Consultant Change Management Schwerpunkt Datenanalyse (m/w/d)",
-  "arbeitgeber": "mgm consulting partners Gmbh",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3105411796943600-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "einstieg",
-  "remote": true,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin",
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-12-11",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:20354-1664965-1-S",
-  "titel": "Promovierte*r wissenschaftliche*r Mitarbeiter*in  Semantic Knowledge Engineering &...",
-  "arbeitgeber": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20354-1664965-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit",
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-12-17",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-17",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "forschung",
-   "oeffentlich"
-  ]
- },
- {
-  "id": "ba:20354-1665197-1-S",
-  "titel": "Research Assistant (m/f/d) in the field of Mechanical Engineering, Energy Engineering or a...",
-  "arbeitgeber": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20354-1665197-1-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-12-17",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-17",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "forschung",
-   "oeffentlich"
-  ]
- },
- {
-  "id": "ba:20536-4bymhz34n3-S",
-  "titel": "Wissenschaftliche Mitarbeiter*innen/ Doktorand*innen im Instit...",
-  "arbeitgeber": "Technische Universität Hamburg",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-4bymhz34n3-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-11-27",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-28",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "ba:20536-5n448wdzx2-S",
-  "titel": "Research Associate (m/f/d) at the Institute of Applied Polymer...",
-  "arbeitgeber": "Technische Universität Hamburg",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-5n448wdzx2-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-12-02",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-03",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "ba:16470-44636055-1216-S",
-  "titel": "Werkstudent Data Analytics (m/w/d)",
-  "arbeitgeber": "Telefónica Germany GmbH & Co. OHG",
-  "ort": "Teltow (Brandenburg)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16470-44636055-1216-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-12-17",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-17",
-  "zuletzt_gesehen": "2026-12-18",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:10001-1004076323-S",
-  "titel": "Werkstudent:in Netzpläne (m/w/d)",
-  "arbeitgeber": "aconium GmbH Hauptsitz Berlin",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076323-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-11-26",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-26",
   "zuletzt_gesehen": "2026-12-18",
   "arbeitgeber_typ": [
    "unternehmen"
@@ -555,6 +262,347 @@
   ]
  },
  {
+  "id": "ba:12811-2399696-S",
+  "titel": "Werkstudent Data Science (m/w/d),Berlin,Dortmund,Düsseldorf",
+  "arbeitgeber": "Materna Information & Communications SE",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399696-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-17",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:12288-5021708378-S",
+  "titel": "Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)",
+  "arbeitgeber": "Schleswig-Holstein Netz GmbH",
+  "ort": "Quickborn, Kreis Pinneberg (Schleswig_Holstein)",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021708378-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "teilzeit",
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-15",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-16",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:13151-1663584-1-S",
+  "titel": "Werkstudent*in Retailsteuerung Neufahrzeuge",
+  "arbeitgeber": "Mercedes-Benz Group AG",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1663584-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-17",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-11",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:11937-37528_60198-1-S",
+  "titel": "Praktikum Business Intelligence & Data Analyitics - BI Reporting maxingvest (m/w/d)",
+  "arbeitgeber": "Tchibo GmbH Abteilung HRO/HRO-P",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-37528_60198-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "praktikum",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-17",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-17",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:12122-988280352-S",
+  "titel": "Datenassistent (m/w/d)",
+  "arbeitgeber": "persona service AG & Co.KG Niederlassung Chemnitz-Nord",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988280352-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-04",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-05",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:11956-3105411796943600-S",
+  "titel": "mgm technology partners GmbH: (Junior) Consultant Change Management Schwerpunkt Datenanalyse (m/w/d)",
+  "arbeitgeber": "mgm consulting partners Gmbh",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3105411796943600-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "einstieg",
+  "remote": true,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin",
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-11",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-11",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:20354-1664965-1-S",
+  "titel": "Promovierte*r wissenschaftliche*r Mitarbeiter*in  Semantic Knowledge Engineering &...",
+  "arbeitgeber": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20354-1664965-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit",
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-17",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-17",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "forschung",
+   "oeffentlich"
+  ]
+ },
+ {
+  "id": "ba:15861-44641867-1218-S",
+  "titel": "Doktorand*in für Promotion - Prozessmodellierung höchstintegrierter Mikroelektronik",
+  "arbeitgeber": "Fraunhofer-Gesellschaft e.V. Zentrale München",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44641867-1218-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-19",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-19",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:15861-44641786-1218-S",
+  "titel": "Doktorand*in für Promotion - Zuverlässigkeitsbewertung von Chiplet-Aufbauten",
+  "arbeitgeber": "Fraunhofer-Gesellschaft e.V. Zentrale München",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44641786-1218-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-19",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-19",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:20354-1665197-1-S",
+  "titel": "Research Assistant (m/f/d) in the field of Mechanical Engineering, Energy Engineering or a...",
+  "arbeitgeber": "Bundesanstalt für Materialforschung und -prüfung (BAM)",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20354-1665197-1-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-17",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-17",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "forschung",
+   "oeffentlich"
+  ]
+ },
+ {
+  "id": "ba:20536-4bymhz34n3-S",
+  "titel": "Wissenschaftliche Mitarbeiter*innen/ Doktorand*innen im Instit...",
+  "arbeitgeber": "Technische Universität Hamburg",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-4bymhz34n3-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-11-27",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-28",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:20536-5n448wdzx2-S",
+  "titel": "Research Associate (m/f/d) at the Institute of Applied Polymer...",
+  "arbeitgeber": "Technische Universität Hamburg",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-5n448wdzx2-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-02",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-03",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "ba:16470-44636055-1216-S",
+  "titel": "Werkstudent Data Analytics (m/w/d)",
+  "arbeitgeber": "Telefónica Germany GmbH & Co. OHG",
+  "ort": "Teltow (Brandenburg)",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16470-44636055-1216-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-17",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-17",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:10001-1004076323-S",
+  "titel": "Werkstudent:in Netzpläne (m/w/d)",
+  "arbeitgeber": "aconium GmbH Hauptsitz Berlin",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076323-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-11-26",
+  "frist": null,
+  "zuerst_gesehen": "2026-11-26",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
   "id": "ba:13151-1661793-1-S",
   "titel": "Student*in für Masterarbeit Lean Management",
   "arbeitgeber": "Mercedes-Benz Group AG",
@@ -573,7 +621,7 @@
   "veroeffentlicht": "2026-12-17",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -597,7 +645,7 @@
   "veroeffentlicht": "2026-12-14",
   "frist": null,
   "zuerst_gesehen": "2026-12-14",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -621,7 +669,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -645,7 +693,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -669,7 +717,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -693,7 +741,7 @@
   "veroeffentlicht": "2026-12-03",
   "frist": null,
   "zuerst_gesehen": "2026-12-04",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -717,7 +765,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -741,7 +789,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -766,7 +814,7 @@
   "veroeffentlicht": "2026-12-15",
   "frist": null,
   "zuerst_gesehen": "2026-12-16",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung",
    "oeffentlich"
@@ -791,7 +839,7 @@
   "veroeffentlicht": "2026-12-18",
   "frist": null,
   "zuerst_gesehen": "2026-12-18",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -816,7 +864,7 @@
   "veroeffentlicht": "2026-12-17",
   "frist": null,
   "zuerst_gesehen": "2026-12-18",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -840,7 +888,7 @@
   "veroeffentlicht": "2026-12-01",
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -865,7 +913,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -889,7 +937,7 @@
   "veroeffentlicht": "2026-11-23",
   "frist": null,
   "zuerst_gesehen": "2026-11-23",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -913,9 +961,33 @@
   "veroeffentlicht": "2026-11-26",
   "frist": null,
   "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:15861-44641778-1218-S",
+  "titel": "Doktorand*in für Promotion - Warpage und thermo-mechanische Spannungen im Advanced Packaging",
+  "arbeitgeber": "Fraunhofer-Gesellschaft e.V. Zentrale München",
+  "ort": "Berlin",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44641778-1218-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "vollzeit"
+  ],
+  "veroeffentlicht": "2026-12-19",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-19",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "forschung"
   ]
  },
  {
@@ -937,7 +1009,7 @@
   "veroeffentlicht": "2026-12-08",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -961,7 +1033,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -985,7 +1057,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1009,7 +1081,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1033,7 +1105,7 @@
   "veroeffentlicht": "2026-12-11",
   "frist": null,
   "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1057,7 +1129,7 @@
   "veroeffentlicht": "2026-12-08",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1081,7 +1153,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1105,7 +1177,7 @@
   "veroeffentlicht": "2026-11-27",
   "frist": null,
   "zuerst_gesehen": "2026-11-27",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1129,7 +1201,7 @@
   "veroeffentlicht": "2026-11-24",
   "frist": null,
   "zuerst_gesehen": "2026-11-25",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1153,7 +1225,7 @@
   "veroeffentlicht": "2026-12-17",
   "frist": null,
   "zuerst_gesehen": "2026-12-17",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1178,7 +1250,7 @@
   "veroeffentlicht": "2026-11-24",
   "frist": null,
   "zuerst_gesehen": "2026-11-24",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1202,7 +1274,7 @@
   "veroeffentlicht": "2026-12-09",
   "frist": null,
   "zuerst_gesehen": "2026-12-09",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1226,7 +1298,7 @@
   "veroeffentlicht": "2026-12-11",
   "frist": null,
   "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1250,7 +1322,7 @@
   "veroeffentlicht": "2026-12-10",
   "frist": null,
   "zuerst_gesehen": "2026-12-10",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1274,7 +1346,7 @@
   "veroeffentlicht": "2026-12-08",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1298,9 +1370,31 @@
   "veroeffentlicht": "2026-12-01",
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "unternehmen"
+  ]
+ },
+ {
+  "id": "leibniz:promotionsstelle-wmd-im-arbeitsbereich-kompetenzen",
+  "titel": "Promotionsstelle (w/m/d) im Arbeitsbereich Kompetenzen",
+  "arbeitgeber": "Leibniz-Institut für Bildungsverläufe (LIfBi), Bamberg <!--",
+  "ort": "Bamberg <!--",
+  "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/promotionsstelle-wmd-im-arbeitsbereich-kompetenzen",
+  "quelle": "Leibniz-Stellenportal",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Weitere Orte"
+  ],
+  "arbeitszeit": [],
+  "veroeffentlicht": null,
+  "frist": null,
+  "zuerst_gesehen": "2026-12-19",
+  "zuletzt_gesehen": "2026-12-19",
+  "arbeitgeber_typ": [
+   "forschung"
   ]
  },
  {
@@ -1320,7 +1414,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-16",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1344,7 +1438,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1366,7 +1460,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-09",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1390,7 +1484,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-05",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1414,7 +1508,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-03",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1436,7 +1530,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1458,7 +1552,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1480,7 +1574,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-28",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1504,7 +1598,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1526,7 +1620,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-18",
+  "zuletzt_gesehen": "2026-12-19",
   "arbeitgeber_typ": [
    "forschung"
   ]
