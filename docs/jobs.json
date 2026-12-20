@@ -1,7 +1,7 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-19T11:48+01:00",
- "heute": "2026-12-19",
+ "aktualisiert": "2026-12-20T11:52+01:00",
+ "heute": "2026-12-20",
  "quellen": {
   "Arbeitsagentur": "ok",
   "service.bund.de": "fehler",
@@ -29,7 +29,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -53,7 +53,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -77,7 +77,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -99,7 +99,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -123,7 +123,7 @@
    "veroeffentlicht": "2026-12-18",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -147,7 +147,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -172,7 +172,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -196,7 +196,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-17",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -221,7 +221,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-17",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -246,7 +246,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-17",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -271,7 +271,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-17",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -295,31 +295,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-17",
-   "zuletzt_gesehen": "2026-12-19",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:12288-5022063707-S",
-   "titel": "Quereinsteiger Data Analyst (m/w/d)",
-   "arbeitgeber": "StackFuel GmbH",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022063707-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-15",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-16",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -368,7 +344,7 @@
    "veroeffentlicht": "2026-12-15",
    "frist": null,
    "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -393,7 +369,7 @@
    "veroeffentlicht": "2026-12-15",
    "frist": null,
    "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung",
     "oeffentlich"
@@ -416,7 +392,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -440,7 +416,7 @@
    "veroeffentlicht": "2026-12-14",
    "frist": null,
    "zuerst_gesehen": "2026-12-14",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -464,7 +440,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -489,7 +465,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -513,7 +489,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -537,7 +513,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -561,7 +537,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -585,7 +561,7 @@
    "veroeffentlicht": "2026-12-10",
    "frist": null,
    "zuerst_gesehen": "2026-12-10",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -609,7 +585,7 @@
    "veroeffentlicht": "2026-12-09",
    "frist": null,
    "zuerst_gesehen": "2026-12-09",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -631,7 +607,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-09",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -655,7 +631,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -679,7 +655,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -703,7 +679,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -727,7 +703,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -751,7 +727,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -775,7 +751,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -799,7 +775,7 @@
    "veroeffentlicht": "2026-12-04",
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -823,7 +799,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -847,55 +823,7 @@
    "veroeffentlicht": "2026-12-03",
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-19",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "leibniz:studentische-hilfskraft-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomisches-panel-soep",
-   "titel": "Studentische Hilfskraft (w/m/div) für die forschungsbasierte Infrastruktureinrichtung Sozio-oekonomisches Panel (SOEP)",
-   "arbeitgeber": "DIW Berlin - Deutsches Institut für Wirtschaftsforschung (DIW) <!--",
-   "ort": "",
-   "url": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/studentische-hilfskraft-wmdiv-fuer-die-forschungsbasierte-infrastruktureinrichtung-sozio-oekonomisches-panel-soep",
-   "quelle": "Leibniz-Stellenportal",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": null,
-   "frist": null,
-   "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-16",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "ba:20536-853e2pbb63-S",
-   "titel": "Wissenschaftliche*r Mitarbeiter*in am Institut für Thermische ...",
-   "arbeitgeber": "Technische Universität Hamburg",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-853e2pbb63-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-02",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-16",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -919,7 +847,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -943,7 +871,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -989,7 +917,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1013,7 +941,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1035,7 +963,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1057,7 +985,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1081,7 +1009,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1103,7 +1031,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1127,7 +1055,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1151,7 +1079,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1175,7 +1103,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1200,7 +1128,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1224,7 +1152,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1248,7 +1176,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1272,7 +1200,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1296,7 +1224,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1320,7 +1248,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1368,7 +1296,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1392,7 +1320,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1414,7 +1342,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1438,7 +1366,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1463,7 +1391,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-24",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1487,55 +1415,7 @@
    "veroeffentlicht": "2026-11-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-19",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-984548745-S",
-   "titel": "Technology Consultant - Financial Services (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984548745-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-18",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-16",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-984548766-S",
-   "titel": "Technology Consultant - Financial Services (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984548766-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-18",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-16",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1559,7 +1439,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-19",
+   "zuletzt_gesehen": "2026-12-20",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1584,54 +1464,6 @@
    "frist": null,
    "zuerst_gesehen": "2026-11-20",
    "zuletzt_gesehen": "2026-12-18",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-891233324-S",
-   "titel": "Trainee SAP Data Analytics & AI - Public Sector (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-891233324-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "trainee",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-18",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-16",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-984541861-S",
-   "titel": "Trainee SAP Data Analytics & AI - Public Sector (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-984541861-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "trainee",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-11-18",
-   "frist": null,
-   "zuerst_gesehen": "2026-11-18",
-   "zuletzt_gesehen": "2026-12-16",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
