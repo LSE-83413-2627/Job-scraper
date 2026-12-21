@@ -1,7 +1,7 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-20T11:52+01:00",
- "heute": "2026-12-20",
+ "aktualisiert": "2026-12-21T14:01+01:00",
+ "heute": "2026-12-21",
  "quellen": {
   "Arbeitsagentur": "ok",
   "service.bund.de": "fehler",
@@ -10,6 +10,54 @@
   "DeZIM": "ok"
  },
  "jobs": [
+  {
+   "id": "ba:20536-560a9vec5i-S",
+   "titel": "Research Associate (m/f/d) at the Institute of Communication N...",
+   "arbeitgeber": "Technische Universität Hamburg",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20536-560a9vec5i-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "phd",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-21",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-21",
+   "zuletzt_gesehen": "2026-12-21",
+   "arbeitgeber_typ": [
+    "forschung"
+   ]
+  },
+  {
+   "id": "ba:15158-2026289159-S",
+   "titel": "Recruitment Coordinator / Recruiting Operations, German Speaker (m/w/d)",
+   "arbeitgeber": "Tesla Germany GmbH",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15158-2026289159-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-21",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-21",
+   "zuletzt_gesehen": "2026-12-21",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
   {
    "id": "ba:15861-44641867-1218-S",
    "titel": "Doktorand*in für Promotion - Prozessmodellierung höchstintegrierter Mikroelektronik",
@@ -29,7 +77,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -53,7 +101,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -77,7 +125,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -99,7 +147,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -123,7 +171,7 @@
    "veroeffentlicht": "2026-12-18",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -147,7 +195,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -172,31 +220,31 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
   },
   {
-   "id": "ba:11937-37528_60198-1-S",
-   "titel": "Praktikum Business Intelligence & Data Analyitics - BI Reporting maxingvest (m/w/d)",
-   "arbeitgeber": "Tchibo GmbH Abteilung HRO/HRO-P",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-37528_60198-1-S",
+   "id": "ba:12951-306f915b-a4a9-4acb--S",
+   "titel": "Trainee Prozessmanagement (w/m/d)",
+   "arbeitgeber": "Berliner Verkehrsbetriebe (BVG) - AöR -",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-306f915b-a4a9-4acb--S",
    "quelle": "Arbeitsagentur",
-   "typ": "praktikum",
+   "typ": "trainee",
    "remote": false,
    "land": "Deutschland",
    "regionen": [
-    "Hamburg"
+    "Berlin"
    ],
    "arbeitszeit": [
     "vollzeit"
    ],
-   "veroeffentlicht": "2026-12-17",
+   "veroeffentlicht": "2026-12-21",
    "frist": null,
    "zuerst_gesehen": "2026-12-17",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -277,17 +325,17 @@
    ]
   },
   {
-   "id": "ba:12951-306f915b-a4a9-4acb--S",
-   "titel": "Trainee Prozessmanagement (w/m/d)",
-   "arbeitgeber": "Berliner Verkehrsbetriebe (BVG) - AöR -",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-306f915b-a4a9-4acb--S",
+   "id": "ba:11937-37528_60198-1-S",
+   "titel": "Praktikum Business Intelligence & Data Analyitics - BI Reporting maxingvest (m/w/d)",
+   "arbeitgeber": "Tchibo GmbH Abteilung HRO/HRO-P",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-37528_60198-1-S",
    "quelle": "Arbeitsagentur",
-   "typ": "trainee",
+   "typ": "praktikum",
    "remote": false,
    "land": "Deutschland",
    "regionen": [
-    "Berlin"
+    "Hamburg"
    ],
    "arbeitszeit": [
     "vollzeit"
@@ -295,56 +343,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-17",
-   "zuletzt_gesehen": "2026-12-20",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:10001-1004158963-S",
-   "titel": "Wissenschaftliche*r Mitarbeiter*in (m/w/d)",
-   "arbeitgeber": "Akkon-Hochschule für Humanwissenschaften gGmbH Akkon-Hochschule",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004158963-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "phd",
-   "remote": true,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "teilzeit"
-   ],
-   "veroeffentlicht": "2026-12-15",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-17",
-   "arbeitgeber_typ": [
-    "forschung"
-   ]
-  },
-  {
-   "id": "ba:12288-5021708378-S",
-   "titel": "Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)",
-   "arbeitgeber": "Schleswig-Holstein Netz GmbH",
-   "ort": "Quickborn, Kreis Pinneberg (Schleswig_Holstein)",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021708378-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "werkstudent",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "teilzeit",
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-15",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -376,6 +375,31 @@
    ]
   },
   {
+   "id": "ba:12288-5021708378-S",
+   "titel": "Werkstudent HSEQ Datenvisualisierung Power BI (m/w/d)",
+   "arbeitgeber": "Schleswig-Holstein Netz GmbH",
+   "ort": "Quickborn, Kreis Pinneberg (Schleswig_Holstein)",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5021708378-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "werkstudent",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "teilzeit",
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-15",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-16",
+   "zuletzt_gesehen": "2026-12-21",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
    "id": "leibniz:wissenschaftlicher-mitarbeiterin-fuer-transferprozesse-und-laenderkooperationen",
    "titel": "Wissenschaftliche*r Mitarbeiter*in für Transferprozesse und Länderkooperationen",
    "arbeitgeber": "DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation, Frankfurt am Main <!--",
@@ -392,7 +416,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -416,7 +440,7 @@
    "veroeffentlicht": "2026-12-14",
    "frist": null,
    "zuerst_gesehen": "2026-12-14",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -440,7 +464,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -465,7 +489,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -489,7 +513,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -513,7 +537,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -537,7 +561,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -561,7 +585,7 @@
    "veroeffentlicht": "2026-12-10",
    "frist": null,
    "zuerst_gesehen": "2026-12-10",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -585,7 +609,7 @@
    "veroeffentlicht": "2026-12-09",
    "frist": null,
    "zuerst_gesehen": "2026-12-09",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -607,7 +631,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-09",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -631,7 +655,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -655,7 +679,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -679,7 +703,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -703,7 +727,7 @@
    "veroeffentlicht": "2026-12-08",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -727,7 +751,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -751,7 +775,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -775,7 +799,7 @@
    "veroeffentlicht": "2026-12-04",
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -799,7 +823,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -823,7 +847,7 @@
    "veroeffentlicht": "2026-12-03",
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -847,7 +871,7 @@
    "veroeffentlicht": "2026-12-02",
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -871,7 +895,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -917,7 +941,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -941,7 +965,7 @@
    "veroeffentlicht": "2026-12-01",
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -963,7 +987,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -985,7 +1009,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1009,7 +1033,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1031,7 +1055,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-28",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1055,7 +1079,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1079,7 +1103,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1103,7 +1127,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1128,7 +1152,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1152,7 +1176,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1176,7 +1200,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1200,7 +1224,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1224,7 +1248,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1248,7 +1272,7 @@
    "veroeffentlicht": "2026-11-27",
    "frist": null,
    "zuerst_gesehen": "2026-11-27",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1296,7 +1320,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1320,7 +1344,7 @@
    "veroeffentlicht": "2026-11-26",
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1342,7 +1366,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1366,7 +1390,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-25",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1391,7 +1415,7 @@
    "veroeffentlicht": "2026-11-24",
    "frist": null,
    "zuerst_gesehen": "2026-11-24",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1415,7 +1439,7 @@
    "veroeffentlicht": "2026-11-23",
    "frist": null,
    "zuerst_gesehen": "2026-11-23",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1439,7 +1463,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-20",
+   "zuletzt_gesehen": "2026-12-21",
    "arbeitgeber_typ": [
     "forschung"
    ]
