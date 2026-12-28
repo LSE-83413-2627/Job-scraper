@@ -1,75 +1,5 @@
 [
  {
-  "id": "bund:6735937",
-  "titel": "Bibliothekar:in (w/d/m) für Datenmanagement und digitale Dienste",
-  "arbeitgeber": "Stiftung Preußischer Kulturbesitz",
-  "ort": "Berlin",
-  "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Stiftung-Preussischer-Kulturbesitz/2026/12/6735937.html",
-  "quelle": "service.bund.de",
-  "typ": "weitere",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [],
-  "veroeffentlicht": "2026-12-01",
-  "frist": "2026-12-27",
-  "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-06",
-  "arbeitgeber_typ": [
-   "oeffentlich"
-  ]
- },
- {
-  "id": "ba:10001-1004076323-S",
-  "titel": "Werkstudent:in Netzpläne (m/w/d)",
-  "arbeitgeber": "aconium GmbH Hauptsitz Berlin",
-  "ort": "Berlin",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076323-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-11-26",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-24",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
-  "id": "ba:10001-1004076434-S",
-  "titel": "Werkstudent (m/w/d) Arbeitsschutzmanagement",
-  "arbeitgeber": "Willke Holding GmbH",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076434-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "werkstudent",
-  "remote": true,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": "2026-11-26",
-  "frist": null,
-  "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-24",
-  "arbeitgeber_typ": [
-   "unternehmen"
-  ]
- },
- {
   "id": "ba:20536-4bymhz34n3-S",
   "titel": "Wissenschaftliche Mitarbeiter*innen/ Doktorand*innen im Instit...",
   "arbeitgeber": "Technische Universität Hamburg",
@@ -359,52 +289,6 @@
   ]
  },
  {
-  "id": "seite:DeZIM:aHR0cHM6Ly93d3cuZGV6aW0taW5zdGl0dXQuZGUvam9icy9z",
-  "titel": "Studentische*r Mitarbeiter*in (m/w/d/k. A.) in der Abteilung Integration für das Projekt PRIME",
-  "arbeitgeber": "Deutsches Zentrum für Integrations- und Migrationsforschung (DeZIM)",
-  "ort": "Berlin",
-  "url": "https://www.dezim-institut.de/jobs/studentischer-mitarbeiterin-m-w-d-k-a-integration/",
-  "quelle": "DeZIM",
-  "typ": "werkstudent",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [
-   "teilzeit"
-  ],
-  "veroeffentlicht": null,
-  "frist": null,
-  "zuerst_gesehen": "2026-11-21",
-  "zuletzt_gesehen": "2026-12-26",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
-  "id": "seite:DeZIM:aHR0cHM6Ly93d3cuZGV6aW0taW5zdGl0dXQuZGUvam9icy93",
-  "titel": "Wissenschaftliche*r Mitarbeiter*in (m/w/d/k. A.) in der Abteilung Integration für das Projekt PRIME",
-  "arbeitgeber": "Deutsches Zentrum für Integrations- und Migrationsforschung (DeZIM)",
-  "ort": "Berlin",
-  "url": "https://www.dezim-institut.de/jobs/wissenschaftlicher-mitarbeiterin-m-w-d-k-a-integration/",
-  "quelle": "DeZIM",
-  "typ": "phd",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Berlin"
-  ],
-  "arbeitszeit": [],
-  "veroeffentlicht": null,
-  "frist": null,
-  "zuerst_gesehen": "2026-11-26",
-  "zuletzt_gesehen": "2026-12-26",
-  "arbeitgeber_typ": [
-   "forschung"
-  ]
- },
- {
   "id": "ba:12811-2399696-S",
   "titel": "Werkstudent Data Science (m/w/d),Berlin,Dortmund,Düsseldorf",
   "arbeitgeber": "Materna Information & Communications SE",
@@ -423,7 +307,7 @@
   "veroeffentlicht": "2026-12-17",
   "frist": null,
   "zuerst_gesehen": "2026-12-18",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -448,7 +332,7 @@
   "veroeffentlicht": "2026-12-15",
   "frist": null,
   "zuerst_gesehen": "2026-12-16",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -472,7 +356,7 @@
   "veroeffentlicht": "2026-12-17",
   "frist": null,
   "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -496,7 +380,7 @@
   "veroeffentlicht": "2026-12-17",
   "frist": null,
   "zuerst_gesehen": "2026-12-17",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -520,7 +404,7 @@
   "veroeffentlicht": "2026-12-24",
   "frist": null,
   "zuerst_gesehen": "2026-12-24",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -544,7 +428,7 @@
   "veroeffentlicht": "2026-12-04",
   "frist": null,
   "zuerst_gesehen": "2026-12-05",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -568,7 +452,7 @@
   "veroeffentlicht": "2026-12-19",
   "frist": null,
   "zuerst_gesehen": "2026-12-19",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -592,7 +476,7 @@
   "veroeffentlicht": "2026-12-19",
   "frist": null,
   "zuerst_gesehen": "2026-12-19",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -617,7 +501,7 @@
   "veroeffentlicht": "2026-12-22",
   "frist": null,
   "zuerst_gesehen": "2026-12-22",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -641,7 +525,7 @@
   "veroeffentlicht": "2026-12-22",
   "frist": null,
   "zuerst_gesehen": "2026-12-22",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -665,7 +549,7 @@
   "veroeffentlicht": "2026-12-21",
   "frist": null,
   "zuerst_gesehen": "2026-12-21",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -689,33 +573,9 @@
   "veroeffentlicht": "2026-12-02",
   "frist": null,
   "zuerst_gesehen": "2026-12-03",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
-  ]
- },
- {
-  "id": "ba:16947-991774707-S",
-  "titel": "Metrology Test internship (d/f/m)",
-  "arbeitgeber": "Airbus Operations GmbH Werk Bremen",
-  "ort": "Hamburg",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991774707-S",
-  "quelle": "Arbeitsagentur",
-  "typ": "praktikum",
-  "remote": false,
-  "land": "Deutschland",
-  "regionen": [
-   "Hamburg"
-  ],
-  "arbeitszeit": [
-   "vollzeit"
-  ],
-  "veroeffentlicht": "2026-12-23",
-  "frist": null,
-  "zuerst_gesehen": "2026-12-23",
-  "zuletzt_gesehen": "2026-12-27",
-  "arbeitgeber_typ": [
-   "unternehmen"
   ]
  },
  {
@@ -737,7 +597,55 @@
   "veroeffentlicht": "2026-12-17",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:16947-991774707-S",
+  "titel": "Metrology Test internship (d/f/m)",
+  "arbeitgeber": "Airbus Operations GmbH Werk Bremen",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-991774707-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "praktikum",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-23",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-23",
+  "zuletzt_gesehen": "2026-12-28",
+  "arbeitgeber_typ": [
+   "unternehmen"
+  ]
+ },
+ {
+  "id": "ba:16947-990843256-S",
+  "titel": "Working Student – Electrical Engineering - Digitalization & Automation (d/f/m)",
+  "arbeitgeber": "Airbus Operations GmbH Werk Bremen",
+  "ort": "Hamburg",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990843256-S",
+  "quelle": "Arbeitsagentur",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Hamburg"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": "2026-12-18",
+  "frist": null,
+  "zuerst_gesehen": "2026-12-28",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -761,7 +669,7 @@
   "veroeffentlicht": "2026-12-14",
   "frist": null,
   "zuerst_gesehen": "2026-12-14",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -785,7 +693,7 @@
   "veroeffentlicht": "2026-12-03",
   "frist": null,
   "zuerst_gesehen": "2026-12-04",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -809,7 +717,7 @@
   "veroeffentlicht": "2026-12-23",
   "frist": null,
   "zuerst_gesehen": "2026-12-24",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -833,7 +741,7 @@
   "veroeffentlicht": "2026-12-18",
   "frist": null,
   "zuerst_gesehen": "2026-12-18",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -857,7 +765,7 @@
   "veroeffentlicht": "2026-12-23",
   "frist": null,
   "zuerst_gesehen": "2026-12-23",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -882,7 +790,7 @@
   "veroeffentlicht": "2026-12-17",
   "frist": null,
   "zuerst_gesehen": "2026-12-18",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -906,7 +814,7 @@
   "veroeffentlicht": "2026-12-01",
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -931,7 +839,7 @@
   "veroeffentlicht": "2026-12-26",
   "frist": null,
   "zuerst_gesehen": "2026-12-26",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -955,7 +863,7 @@
   "veroeffentlicht": "2026-12-23",
   "frist": null,
   "zuerst_gesehen": "2026-12-24",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -979,7 +887,7 @@
   "veroeffentlicht": "2026-12-23",
   "frist": null,
   "zuerst_gesehen": "2026-12-24",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1003,7 +911,7 @@
   "veroeffentlicht": "2026-12-23",
   "frist": null,
   "zuerst_gesehen": "2026-12-23",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1028,7 +936,7 @@
   "veroeffentlicht": "2026-12-11",
   "frist": null,
   "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1052,7 +960,7 @@
   "veroeffentlicht": "2026-12-21",
   "frist": null,
   "zuerst_gesehen": "2026-12-21",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1076,7 +984,7 @@
   "veroeffentlicht": "2026-12-08",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1100,7 +1008,7 @@
   "veroeffentlicht": "2026-12-19",
   "frist": null,
   "zuerst_gesehen": "2026-12-19",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1124,7 +1032,7 @@
   "veroeffentlicht": "2026-12-22",
   "frist": null,
   "zuerst_gesehen": "2026-12-22",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1148,7 +1056,7 @@
   "veroeffentlicht": "2026-12-11",
   "frist": null,
   "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1172,7 +1080,7 @@
   "veroeffentlicht": "2026-12-08",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1196,7 +1104,7 @@
   "veroeffentlicht": "2026-12-24",
   "frist": null,
   "zuerst_gesehen": "2026-12-25",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1220,7 +1128,7 @@
   "veroeffentlicht": "2026-12-09",
   "frist": null,
   "zuerst_gesehen": "2026-12-09",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1244,7 +1152,7 @@
   "veroeffentlicht": "2026-12-11",
   "frist": null,
   "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1268,7 +1176,7 @@
   "veroeffentlicht": "2026-12-10",
   "frist": null,
   "zuerst_gesehen": "2026-12-10",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1292,7 +1200,7 @@
   "veroeffentlicht": "2026-12-08",
   "frist": null,
   "zuerst_gesehen": "2026-12-08",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1316,7 +1224,7 @@
   "veroeffentlicht": "2026-12-01",
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "unternehmen"
   ]
@@ -1338,7 +1246,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-23",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1360,7 +1268,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-19",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1382,7 +1290,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-16",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1406,7 +1314,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-11",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1428,7 +1336,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-09",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1452,7 +1360,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-05",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1476,7 +1384,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-03",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1498,7 +1406,7 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
@@ -1520,7 +1428,53 @@
   "veroeffentlicht": null,
   "frist": null,
   "zuerst_gesehen": "2026-12-02",
-  "zuletzt_gesehen": "2026-12-27",
+  "zuletzt_gesehen": "2026-12-28",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "seite:DeZIM:aHR0cHM6Ly93d3cuZGV6aW0taW5zdGl0dXQuZGUvam9icy9z",
+  "titel": "Studentische*r Mitarbeiter*in (m/w/d/k. A.) in der Abteilung Integration für das Projekt PRIME",
+  "arbeitgeber": "Deutsches Zentrum für Integrations- und Migrationsforschung (DeZIM)",
+  "ort": "Berlin",
+  "url": "https://www.dezim-institut.de/jobs/studentischer-mitarbeiterin-m-w-d-k-a-integration/",
+  "quelle": "DeZIM",
+  "typ": "werkstudent",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [
+   "teilzeit"
+  ],
+  "veroeffentlicht": null,
+  "frist": null,
+  "zuerst_gesehen": "2026-11-21",
+  "zuletzt_gesehen": "2026-12-28",
+  "arbeitgeber_typ": [
+   "forschung"
+  ]
+ },
+ {
+  "id": "seite:DeZIM:aHR0cHM6Ly93d3cuZGV6aW0taW5zdGl0dXQuZGUvam9icy93",
+  "titel": "Wissenschaftliche*r Mitarbeiter*in (m/w/d/k. A.) in der Abteilung Integration für das Projekt PRIME",
+  "arbeitgeber": "Deutsches Zentrum für Integrations- und Migrationsforschung (DeZIM)",
+  "ort": "Berlin",
+  "url": "https://www.dezim-institut.de/jobs/wissenschaftlicher-mitarbeiterin-m-w-d-k-a-integration/",
+  "quelle": "DeZIM",
+  "typ": "phd",
+  "remote": false,
+  "land": "Deutschland",
+  "regionen": [
+   "Berlin"
+  ],
+  "arbeitszeit": [],
+  "veroeffentlicht": null,
+  "frist": null,
+  "zuerst_gesehen": "2026-11-26",
+  "zuletzt_gesehen": "2026-12-28",
   "arbeitgeber_typ": [
    "forschung"
   ]
