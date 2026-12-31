@@ -1,7 +1,7 @@
 {
  "studiengang": "Applied Social Data Science",
- "aktualisiert": "2026-12-30T13:52+01:00",
- "heute": "2026-12-30",
+ "aktualisiert": "2026-12-31T14:09+01:00",
+ "heute": "2026-12-31",
  "quellen": {
   "Arbeitsagentur": "ok",
   "service.bund.de": "fehler",
@@ -10,6 +10,31 @@
   "DeZIM": "ok"
  },
  "jobs": [
+  {
+   "id": "ba:11956-3105411798671601-S",
+   "titel": "mgm technology partners GmbH: (Junior) Consultant Change Management Schwerpunkt Datenanalyse (m/w/d)",
+   "arbeitgeber": "mgm consulting partners Gmbh",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3105411798671601-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": true,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin",
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-31",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-31",
+   "zuletzt_gesehen": "2026-12-31",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
   {
    "id": "ba:10001-1004212108-S",
    "titel": "KI-gestütztes Online-Marketing Praktikum bei DTC E-Commerce Startup für Schmuck (Remote/Hybrid)",
@@ -29,7 +54,7 @@
    "veroeffentlicht": "2026-12-30",
    "frist": null,
    "zuerst_gesehen": "2026-12-30",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -53,7 +78,7 @@
    "veroeffentlicht": "2026-12-18",
    "frist": null,
    "zuerst_gesehen": "2026-12-28",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -78,7 +103,7 @@
    "veroeffentlicht": "2026-12-26",
    "frist": null,
    "zuerst_gesehen": "2026-12-26",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -102,7 +127,7 @@
    "veroeffentlicht": "2026-12-24",
    "frist": null,
    "zuerst_gesehen": "2026-12-25",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -126,7 +151,7 @@
    "veroeffentlicht": "2026-12-24",
    "frist": null,
    "zuerst_gesehen": "2026-12-24",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -150,7 +175,7 @@
    "veroeffentlicht": "2026-12-23",
    "frist": null,
    "zuerst_gesehen": "2026-12-24",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -174,7 +199,7 @@
    "veroeffentlicht": "2026-12-23",
    "frist": null,
    "zuerst_gesehen": "2026-12-24",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -198,7 +223,7 @@
    "veroeffentlicht": "2026-12-23",
    "frist": null,
    "zuerst_gesehen": "2026-12-24",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -222,7 +247,7 @@
    "veroeffentlicht": "2026-12-23",
    "frist": null,
    "zuerst_gesehen": "2026-12-23",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -246,7 +271,7 @@
    "veroeffentlicht": "2026-12-23",
    "frist": null,
    "zuerst_gesehen": "2026-12-23",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -270,7 +295,7 @@
    "veroeffentlicht": "2026-12-23",
    "frist": null,
    "zuerst_gesehen": "2026-12-23",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -292,7 +317,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-23",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -317,7 +342,7 @@
    "veroeffentlicht": "2026-12-22",
    "frist": null,
    "zuerst_gesehen": "2026-12-22",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -341,7 +366,7 @@
    "veroeffentlicht": "2026-12-22",
    "frist": null,
    "zuerst_gesehen": "2026-12-22",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -365,7 +390,7 @@
    "veroeffentlicht": "2026-12-22",
    "frist": null,
    "zuerst_gesehen": "2026-12-22",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -389,7 +414,7 @@
    "veroeffentlicht": "2026-12-21",
    "frist": null,
    "zuerst_gesehen": "2026-12-21",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -413,7 +438,7 @@
    "veroeffentlicht": "2026-12-21",
    "frist": null,
    "zuerst_gesehen": "2026-12-21",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -437,7 +462,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -461,7 +486,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -485,7 +510,7 @@
    "veroeffentlicht": "2026-12-19",
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -507,7 +532,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-19",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -531,7 +556,7 @@
    "veroeffentlicht": "2026-12-18",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -555,7 +580,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -580,7 +605,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-18",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -604,7 +629,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-17",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -629,7 +654,7 @@
    "veroeffentlicht": "2026-12-15",
    "frist": null,
    "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -651,7 +676,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-16",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -675,7 +700,7 @@
    "veroeffentlicht": "2026-12-14",
    "frist": null,
    "zuerst_gesehen": "2026-12-14",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -699,7 +724,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -748,7 +773,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -772,7 +797,7 @@
    "veroeffentlicht": "2026-12-11",
    "frist": null,
    "zuerst_gesehen": "2026-12-11",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -820,7 +845,7 @@
    "veroeffentlicht": "2026-12-10",
    "frist": null,
    "zuerst_gesehen": "2026-12-10",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -844,7 +869,7 @@
    "veroeffentlicht": "2026-12-09",
    "frist": null,
    "zuerst_gesehen": "2026-12-09",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -866,7 +891,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-09",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -890,55 +915,7 @@
    "veroeffentlicht": "2026-12-17",
    "frist": null,
    "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-30",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-988940581-S",
-   "titel": "Consultant Data Management - Financial Services (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Berlin",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988940581-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Berlin"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-08",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-30",
-   "arbeitgeber_typ": [
-    "unternehmen"
-   ]
-  },
-  {
-   "id": "ba:18989-988940708-S",
-   "titel": "Consultant Data Management - Financial Services (w/m/d)",
-   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
-   "ort": "Hamburg",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988940708-S",
-   "quelle": "Arbeitsagentur",
-   "typ": "einstieg",
-   "remote": false,
-   "land": "Deutschland",
-   "regionen": [
-    "Hamburg"
-   ],
-   "arbeitszeit": [
-    "vollzeit"
-   ],
-   "veroeffentlicht": "2026-12-08",
-   "frist": null,
-   "zuerst_gesehen": "2026-12-08",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -968,6 +945,54 @@
    ]
   },
   {
+   "id": "ba:18989-988940581-S",
+   "titel": "Consultant Data Management - Financial Services (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Berlin",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988940581-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Berlin"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-08",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-31",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
+   "id": "ba:18989-988940708-S",
+   "titel": "Consultant Data Management - Financial Services (w/m/d)",
+   "arbeitgeber": "PricewaterhouseCoopers GmbH WPG",
+   "ort": "Hamburg",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988940708-S",
+   "quelle": "Arbeitsagentur",
+   "typ": "einstieg",
+   "remote": false,
+   "land": "Deutschland",
+   "regionen": [
+    "Hamburg"
+   ],
+   "arbeitszeit": [
+    "vollzeit"
+   ],
+   "veroeffentlicht": "2026-12-08",
+   "frist": null,
+   "zuerst_gesehen": "2026-12-08",
+   "zuletzt_gesehen": "2026-12-31",
+   "arbeitgeber_typ": [
+    "unternehmen"
+   ]
+  },
+  {
    "id": "ba:12122-988280352-S",
    "titel": "Datenassistent (m/w/d)",
    "arbeitgeber": "persona service AG & Co.KG Niederlassung Chemnitz-Nord",
@@ -986,7 +1011,7 @@
    "veroeffentlicht": "2026-12-04",
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "unternehmen"
    ]
@@ -1010,7 +1035,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-05",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1034,7 +1059,7 @@
    "veroeffentlicht": "2026-12-03",
    "frist": null,
    "zuerst_gesehen": "2026-12-04",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1082,7 +1107,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-03",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1152,7 +1177,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1174,7 +1199,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-12-02",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1196,7 +1221,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-26",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
@@ -1220,7 +1245,7 @@
    "veroeffentlicht": null,
    "frist": null,
    "zuerst_gesehen": "2026-11-21",
-   "zuletzt_gesehen": "2026-12-30",
+   "zuletzt_gesehen": "2026-12-31",
    "arbeitgeber_typ": [
     "forschung"
    ]
